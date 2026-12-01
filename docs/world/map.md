@@ -3,7 +3,6 @@
 !!! abstract "Quick facts"
     - One planet, **60 km across**, wrapping the Mediterranean from Gibraltar to Alexandria.
     - Terrain comes from real elevation data, scaled down. The Alps, Atlas, and Apennines are there; so is the desert.
-    - North is up on every map of the planet.
     - Sea water comes from the Water Mod: waves of about ±1 m and a tide of up to 2 m that is strongest near the equator.
     - Roads link the ports, airfields, and depots.
 
@@ -17,10 +16,27 @@ savanna and sand in North Africa.
 There is atmosphere and gravity but no space content. The vanilla planets, encounters, and cargo ships are switched
 off (see [Mod List](../reference/mod-list.md)).
 
+## Map of the planet
+
+![The planet unfolded as a cube cross: six square faces showing the Mediterranean from Gibraltar to Alexandria, with roads, ports, airfields, and depots marked and numbered](../assets/img/map-cube-cross.jpg)
+
+The planet is a cube with rounded faces, so the whole map is six squares. Unfold it like a box and you get this cross:
+Italy and the Alps sit on the top square, North Africa and Egypt on the bottom one, Spain on the left, and Greece,
+Turkey, and the Strait of Gibraltar on the right. Squares that touch in the cross meet on that edge in game; the
+right-hand end of the long row wraps around to the left-hand end.
+
+Ports, airfields, and depots are drawn where their bases actually stand in game, not at the real city.
+
+Places without a base are small rings at their real-world position. Colours show the terrain: sea depth, scrub,
+farmland, desert, rock, and snow on the highest peaks.
+
 ## Water
 
-The sea is a Water Mod sphere at sea level. Low ground inland that is below sea level in real life was raised so it
+The sea comes from the Water Mod by Jakaria. Low ground inland that is below sea level in real life was raised so it
 doesn't flood. Ships float by block volume; sealed small cells and pressurised tanks add buoyancy.
+
+For building information on the water mod, check out the build guide from Jakaria:
+https://steamcommunity.com/sharedfiles/filedetails/?id=2654168726
 
 ## Key places
 
