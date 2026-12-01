@@ -9,21 +9,20 @@
 
 ## How a capture works
 
-1. Deal with the guard bots and any defenders.
+1. Deal with the guard soldiers and any defenders.
 2. Take over a cockpit or remote control on the vehicle. Hostile Takeover handles the hacking.
 3. When you own a controller and no other player or NPC still holds one on that vehicle, every block on it, subgrids
    included, passes to you, shared with your faction.
-
-!!! warning "Ship Core after a capture"
-    A captured vehicle's Ship Core may stay inactive until the world is reloaded. On a server, that means the next
-    restart.
+4. If the vehicle has a Ship Core, it is rebuilt in place a moment later so the core comes online. Anyone seated is
+   put back in their seat.
 
 ## What you can capture
 
 | Where | What |
 |---|---|
-| Hangars | One or two planes: fighters, attackers, bombers, torpedo bombers, cargo planes. Better types at higher War Levels. |
+| Hangars | Planes: fighters, attackers, bombers, torpedo bombers, cargo planes. Better types at higher War Levels. |
 | Garages | One or two ground vehicles of the current War Level, for example AB41 or Panhard 178 at WL1. |
-| Disabled NPC vehicles | Depot patrols and defenders stop when crippled; their turrets keep firing until you knock them out. |
+| Factories | Multiple of a single type of plane or ground vehicle, configured for player use. |
+| Vehicle Depots | Ground vehicles in the depot bay, configured for player use. They get replaced periodically.
 
-Captured vehicles are the same designs that are sold in the stores, so they fit their Ship Core's limits as they come.
+Captured vehicles are the same designs that are sold in the stores, so they fit their Ship Core's limits as they come. Active NPC grids that are captured are configured a little differently than player variants, so may need some minor modifications to use properly.

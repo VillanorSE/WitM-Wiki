@@ -1,10 +1,10 @@
 {
  "pages": {
-  "combat/capturing.md": "362b5962979eb23b2ba2661f68a141d48d26159b9cec5addd461d73e9b072c5e",
+  "combat/capturing.md": "ef69fc78074dbd92c63442a47fa2191c4046bd318ff24ff545cb000bb341aa76",
   "combat/rosters.md": "d6c56657c540b60113c240b8aa95b6013b2c8cf8fd65ddcbcc741d9fd59e305e",
   "combat/ship-cores.md": "11c20e84f973bdb9d3d61b5035b8795adb8227c3c218ae540ac0a2a67edc5a29",
   "combat/weapons.md": "234e3e7c59a09c48c3e34e93ee5836dc7943ee6f9cfb6b83a786538d57a72123",
-  "economy/building.md": "c784534cef98bbbad28833cf974fcbfda9cf2056bc8003d95d8df9da1b1fcf36",
+  "economy/building.md": "d62c9bf16c1dd9189256ac816f47e888c29e865816e05a92d20289ba4d293ff9",
   "economy/salvage.md": "9c2b64a4ba75ac572e35f3596e6636f26d72835ccd249a1384a140a982799cac",
   "economy/stores.md": "a95a5cd841bf99b9895ed1a0af7cd996006810404cc27509363107ef62cf09c0",
   "encounters/air.md": "29081b9eb0da604696d5a6cca38a487b5c620da3ef02bf2dca70a06f2078eb6c",
@@ -19,10 +19,10 @@
   "start/chat-commands.md": "bfe2e674fde5cb40412dad1e4f77dda533b105b301a90227516c5ba480aab190",
   "start/fighting-the-war.md": "b5147d3ea8e13b5abcbc26938c4d9b2aff64f5a893173ac74e2013489fb56a69",
   "start/getting-started.md": "9484d142519682b909627f3a4af48a67676a44ac884d3d619948ab46d7baec9e",
-  "start/playing-on-the-server.md": "4bf5c574c6525029317d199252143e101790d66535a7b9ed9920629fcfe2ae7f",
+  "start/playing-on-the-server.md": "40b91d75da258ae5d12111e9bc3d4a34877f4494c5046c117b3a2e4ae6e2a965",
   "start/whats-new.md": "f56398b762356be81c96c00d4b34f6aa357a919fe89ff5834aa8a18509fcfc53",
   "world/factions.md": "52d8fca9bc6da6debf17279b15fffed3d338362412a3d604db8465695b4b7bd8",
-  "world/map.md": "c8c9c23b1427aaeacbdb3a541dd35bf65af6be5bcf0c951b4e56e9f108e17edc",
+  "world/map.md": "d2af7934dbd7d7efe755fd462d84d5b5db4fecbbdfad01884d21c79a5a270fbb",
   "world/territory-war-level.md": "51dae7552b4b36e1a370058ccbf5f96b687a0593c2dc76b5ab67690783f85302",
   "world/war-news-supply.md": "c31976133a4316a7dae4314aeb3f06d75ac03a3fa979f27142b82bd904012b4d"
  },

@@ -23,7 +23,7 @@ are **defaults**: a server owner can turn any of them back on in the world's Blo
 
 ## Flight Assist
 
-Flight Assist flies your plane's gyros for you. Mouse movement sets a turn rate, the plane rolls into turns, and it
+Flight Assist controls your plane's gyros for you. Mouse movement sets a turn rate, the plane rolls into turns, and it
 eases back to level when you let go. It works above 30 m/s.
 
 | Setting (cockpit Custom Data, section `[Flight Assist]`) | Default |
