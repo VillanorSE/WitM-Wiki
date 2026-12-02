@@ -49,7 +49,10 @@ optional and not used by the scenario's planes.
     A Programmable Block script for large ships: **W/S** step the throttle, **A/D** turn, and the ship holds itself
     level. The throttle setting shows on your HUD (needs the Text HUD API mod, already pulled in).
 
-    Rudders from the Ship Rudders mod will only work where a rudder belongs: in the rear 25% of the hull, in the
+    The ship script steers with your gyros and ship rudders and leaves a tilt under 3 degrees alone (run it with
+    "deadzone 5", "deadzone+" or "deadzone-" to change that).
+
+    Ship rudders (TT Naval Blocks) will only work where a rudder belongs: in the rear 25% of the hull, in the
     water, with open water behind or below. A rudder that fails switches off and says why in its terminal info.
 
 ## Respawn trucks
