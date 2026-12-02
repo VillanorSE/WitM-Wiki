@@ -26,3 +26,9 @@
 | Vehicle Depots | Ground vehicles in the depot bay, configured for player use. They get replaced periodically.
 
 Captured vehicles are the same designs that are sold in the stores, so they fit their Ship Core's limits as they come. Active NPC grids that are captured are configured a little differently than player variants, so may need some minor modifications to use properly.
+
+## Scripts and ownership
+
+A Programmable Block can't see or use blocks owned by Nobody or by another player, even on its own vehicle. If a
+script on a vehicle you took says it can't find a cockpit, thrusters, or gyros, check who owns those blocks and
+transfer them to yourself in the terminal.
