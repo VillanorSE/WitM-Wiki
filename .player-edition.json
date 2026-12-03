@@ -1,7 +1,7 @@
 {
  "pages": {
   "combat/capturing.md": "f1a0650339ba23e9432f2e274d7c4fb83d40d81f025fe4097f525802ba569169",
-  "combat/rosters.md": "d6c56657c540b60113c240b8aa95b6013b2c8cf8fd65ddcbcc741d9fd59e305e",
+  "combat/rosters.md": "a812f3e20a5e299a982fbc20aa6cffccf1e771bb74fd4a0047c82274a46360b2",
   "combat/ship-cores.md": "11c20e84f973bdb9d3d61b5035b8795adb8227c3c218ae540ac0a2a67edc5a29",
   "combat/weapons.md": "234e3e7c59a09c48c3e34e93ee5836dc7943ee6f9cfb6b83a786538d57a72123",
   "economy/building.md": "c4c27df29beda00bc8b87959e5a8bd34c11d90540587e96010a1a0254429b9d5",
@@ -10,8 +10,8 @@
   "encounters/air.md": "29081b9eb0da604696d5a6cca38a487b5c620da3ef02bf2dca70a06f2078eb6c",
   "encounters/ground.md": "031e4c678b927349e6a40c29e2504ddfa2accf112c40dd7e16b3c15251c66d46",
   "encounters/installations.md": "7262119a9dc053c2c04a78562cadba9f79c64ce3a4600e80a26cb64e11e93e22",
-  "encounters/sea.md": "d1232df21ac5301afee112abb4c729668303d876dd06d0b67c3f2d0290bae824",
-  "index.md": "48797d796553b1cb5e25d8d6fe972326b4bddf9e008ee289910ccfc32e79bc23",
+  "encounters/sea.md": "2e7ded48eae3a0c055f8094e5db765f5c252569d57aada7c9a740b61ef2ed5c9",
+  "index.md": "fe7da46049e67ec1a97f6f925dbc37f6e5038f73f819647a1147d32ba0247ab6",
   "reference/credits.md": "300ccc4be1478462196b6d2e3968ff4b56efedadade3c0e387253d93cd865a37",
   "reference/glossary.md": "019c1e73204aeac07bd7459609cea18de4cf4c5725b1aee3693b6ccc80bffa20",
   "reference/mod-list.md": "6a9604b4050b5d9796e00a812c7e9459922809a4038d201167455138d55b6067",
@@ -19,7 +19,7 @@
   "start/chat-commands.md": "bfe2e674fde5cb40412dad1e4f77dda533b105b301a90227516c5ba480aab190",
   "start/fighting-the-war.md": "b5147d3ea8e13b5abcbc26938c4d9b2aff64f5a893173ac74e2013489fb56a69",
   "start/getting-started.md": "9484d142519682b909627f3a4af48a67676a44ac884d3d619948ab46d7baec9e",
-  "start/playing-on-the-server.md": "40b91d75da258ae5d12111e9bc3d4a34877f4494c5046c117b3a2e4ae6e2a965",
+  "start/playing-on-the-server.md": "9623da4f5981bf25c103881091e35f8041c28281e0d7be934f8e35f5982fe6d2",
   "start/whats-new.md": "f56398b762356be81c96c00d4b34f6aa357a919fe89ff5834aa8a18509fcfc53",
   "world/factions.md": "52d8fca9bc6da6debf17279b15fffed3d338362412a3d604db8465695b4b7bd8",
   "world/map.md": "d2af7934dbd7d7efe755fd462d84d5b5db4fecbbdfad01884d21c79a5a270fbb",

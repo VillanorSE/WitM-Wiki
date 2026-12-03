@@ -32,8 +32,8 @@ Without an escort there are no raids, so the convoys are a fight you choose.
 | Corvette | Gabbiano | La Malouine | WL1 (no longer alone from WL5) |
 | Torpedo boat / destroyer | Spica, Francesco Crispi | Bougainville | WL2 |
 | Destroyer | Comandante Margottini | Le Triomphant | WL3 |
-| Cruiser | Trento (heavy) | Émile Bertin, Algérie (heavy) | WL4 |
-| Battleship | | Strasbourg | WL5 |
+| Cruiser | Trento, Zara (heavy) | Émile Bertin, Algérie (heavy) | WL4 |
+| Battleship | Littorio | Strasbourg | WL5 |
 | Carrier | Aquila | Béarn | WL5 |
 
 From WL5 destroyers also spawn as same-type pairs.

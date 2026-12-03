@@ -73,7 +73,8 @@ NPC only (not sold): Ro.43 and Loire 130 floatplanes.
 | La Malouine | <span class="green-side">Green</span> | Corvette | 11,025,000 | 1 | Green ports, Valencia |
 | Francesco Crispi | <span class="gray-side">Gray</span> | Destroyer | 45,650,000 | 2 | Gray ports |
 | Bougainville | <span class="green-side">Green</span> | Aviso (destroyer class) | 47,075,000 | 2 | Green ports |
-| Strasbourg | <span class="green-side">Green</span> | Battleship | 187,775,000 | 5 | Green ports |
+| Zara | <span class="gray-side">Gray</span> | Heavy cruiser | 119,125,000 | 4 | Gray ports |
+| Strasbourg | <span class="green-side">Green</span> | Battleship | 198,575,000 | 5 | Green ports |
+| Littorio | <span class="gray-side">Gray</span> | Battleship | 335,675,000 | 5 | Gray ports |
 
 NPC only for now: Spica, Comandante Margottini, Le Triomphant, Trento, Émile Bertin, Algérie, Aquila, Béarn.
-Coming: the Zara heavy cruiser and the battleship Littorio for Gray.

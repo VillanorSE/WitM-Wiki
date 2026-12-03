@@ -15,6 +15,7 @@ to a warship, and the war around you escalates as everyone fights.
 
 [Getting Started](start/getting-started.md){ .md-button .md-button--primary }
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3799358306){ .md-button }
+[Discord](https://discord.gg/3CkZSXm8wB){ .md-button }
 [What's New](start/whats-new.md){ .md-button }
 [Mod List](reference/mod-list.md){ .md-button }
 
