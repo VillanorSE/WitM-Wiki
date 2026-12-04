@@ -1,7 +1,8 @@
 # Chat Commands
 
 !!! abstract "Quick facts"
-    - WitM's own commands start with `/`: `/alliance` (pick a side) and `/assist` (plane Flight Assist).
+    - WitM's own commands start with `/`: `/alliance` (pick a side), `/launch` (exchange a vehicle deed), and `/assist`
+      (plane Flight Assist).
     - Server commands start with `!`: fix a stuck ship, claim your vote reward, list your grids, and more.
 
 ## WitM commands
@@ -10,6 +11,8 @@
 |---|---|---|
 | `/alliance GRAY` | Faction leader | Ally your faction with Gray; Green becomes your enemy. From the AllianceRepHelper mod. |
 | `/alliance GREEN` | Faction leader | Ally your faction with Green; Gray becomes your enemy. |
+| `/launch` | Anyone carrying a deed | Exchange a vehicle deed for the vehicle, near the vehicle store at one of your side's installations. |
+| `/launch <name>` | Anyone carrying a deed | The same, when you carry several deeds. |
 | `/assist` | Any pilot | Toggle Flight Assist for yourself. |
 | `/assist on` / `/assist off` | Any pilot | Turn Flight Assist on or off for yourself. |
 | `/assist status` | Any pilot | Show whether it is on, with a short pitch report for your current plane. |

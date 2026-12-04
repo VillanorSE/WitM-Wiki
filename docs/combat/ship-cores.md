@@ -32,10 +32,13 @@ ammo, or fuel, so it works as an **armour budget**: you choose between thick pla
 | Destroyer | 1,500 | 8,000 | 890.0 t | 45 m/s | 3 / 15 | 40 Military |
 | Cruiser | 4,500 | 21,000 | 1,530.0 t | 44 m/s | 3 / 10 | 20 Advanced Military |
 | Heavy Cruiser | 5,000 | 21,000 | 2,500.0 t | 44 m/s | 2 / 6 | 30 Advanced Military |
-| Battleship | 8,500 | 25,000 | 2,720.0 t | 39 m/s | 2 / 5 | 40 Advanced Military |
+| Battleship | 8,500 | 27,500 | 4,000.0 t | 39 m/s | 2 / 2 to 5 | 40 Advanced Military |
 | Carrier | 9,250 | 29,000 | 4,070.0 t | 34 m/s | 1 / 3 | 50 Advanced Military |
 | Base | 6,000 | 20,000 | – | static | – / 2 | Basic only |
 | Outpost | 1,200 | 6,000 | – | static | – / 8 | 4 Industrial |
+
+**Battleships** depend on the size of your faction: every faction may have 2, and from 3 members on it may have 1 per
+member, up to 5. You must be in a faction to have one.
 
 ## Weapon limits
 

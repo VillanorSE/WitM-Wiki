@@ -22,6 +22,13 @@
 
 Vehicle prices are on [Rosters](../combat/rosters.md).
 
+### Ship deeds
+
+Ports sell ships as deeds, such as "Strasbourg (deed)".
+Carry the deed to the vehicle store at a port your side holds, or at Valencia, and type `/launch`. The ship appears
+afloat off the port, marked on your GPS, and the deed is used up. You can keep a deed or trade it; whoever holds it can
+launch the ship.
+
 ## Base prices
 
 Prices below are base prices in Space Credits before the 115–135% (selling) or 65–85% (buying) range.
