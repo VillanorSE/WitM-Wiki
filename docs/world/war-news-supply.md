@@ -15,7 +15,7 @@
 | War Score | Just the two sides' scores, as large as the screen allows |
 | Supply Runs | Your side's active truck columns and cargo ships: route, trucks, km to go, and a GPS of the lead vehicle so you can escort it. The enemy's runs appear only as reports, such as "cargo ships at sea originating from Tripoli". |
 
-War News can also give you GPS markers, some with a countdown, for events such as incoming raids.
+War News gives you a GPS marker for two events: when a convoy is sunk and when a carrier is sighted. Neither marker counts down. Raids appear as a headline only, with no marker.
 
 The Supply Runs LCD uses its owner's side: your faction if it is Gray or Green, otherwise whichever side your
 personal or faction standing is friendly with (above 500). With neither, it asks you to pick a side.

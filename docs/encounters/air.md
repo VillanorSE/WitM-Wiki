@@ -40,5 +40,5 @@ treasury. Plane factories also call cargo planes; their arrival completes the fa
 | Base strike | Player bases inside a side's territory, owned by players at −1000 standing or worse with that side | From WL2 |
 | Reprisal | The player who attacked a factory or ammo depot, and hostile players nearby at the time | Any War Level |
 
-A strike is announced on War News with a countdown GPS. Each side sends at most one strike every **60 to 90
+A strike is announced on War News as a headline, with no GPS marker. Each side sends at most one strike every **60 to 90
 minutes**. A reprisal mark wears off after a few hours. Hangars and garages never trigger reprisals.
