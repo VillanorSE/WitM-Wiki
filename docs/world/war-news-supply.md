@@ -1,7 +1,7 @@
 # War News and Supply
 
 !!! abstract "Quick facts"
-    - Three LCD scripts come with the mod: **War News**, **War Score**, and **Supply Runs**. Set any LCD to one of them.
+    - Two LCD scripts come with the mod: **War News** and **Supply Runs**. Set any LCD to one of them.
     - Every port, airfield, and depot holds **supply**. Supply pays for that site's defenders and raids.
     - A site's supply band (**Low**, **Normal**, **Full**) changes its store prices and stock, and whether it can
       launch attacks.
@@ -11,11 +11,13 @@
 
 | Script | Shows |
 |---|---|
-| War News | The news feed: captures, raids, supply shortages, War Level changes, plus both sides' scores |
-| War Score | Just the two sides' scores, as large as the screen allows |
+| War News | The news feed: captures, raids, supply shortages, War Level changes |
 | Supply Runs | Your side's active truck columns and cargo ships: route, trucks, km to go, and a GPS of the lead vehicle so you can escort it. The enemy's runs appear only as reports, such as "cargo ships at sea originating from Tripoli". |
 
 War News gives you a GPS marker for two events: when a convoy is sunk and when a carrier is sighted. Neither marker counts down. Raids appear as a headline only, with no marker.
+
+Scores are hidden in Campaign 1: neither LCD shows them. Only the Campaign Scoreboard (an LCD script, and the
+`/score` command) does. Territory still grows with the fighting, and the War Level still follows it.
 
 The Supply Runs LCD uses its owner's side: your faction if it is Gray or Green, otherwise whichever side your
 personal or faction standing is friendly with (above 500). With neither, it asks you to pick a side.
