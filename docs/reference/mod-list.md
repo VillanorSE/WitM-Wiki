@@ -1,7 +1,7 @@
 # Mod List
 
 !!! abstract "Quick facts"
-    - The server runs 64 mods, all listed here.
+    - The server's mods are listed here.
     - You don't need to add anything yourself: Space Engineers downloads the server's mods when you join.
 
 ## The scenario
@@ -11,6 +11,9 @@
 | WW2-WitM-MES | [3793633400](https://steamcommunity.com/sharedfiles/filedetails/?id=3793633400) | The encounters: ships, aircraft, ground vehicles, ports, airfields, garages, and hangars. |
 | WW2-WitM-Framework | [3793621303](https://steamcommunity.com/sharedfiles/filedetails/?id=3793621303) | The scenario's rules: tech costs, components, stores, and block settings. |
 | WW2-WitM-Planet | [3788435958](https://steamcommunity.com/sharedfiles/filedetails/?id=3788435958) | The Mediterranean planet with its historic locations and roads. |
+| WitM-Block-Weapons | [3852211496](https://steamcommunity.com/sharedfiles/filedetails/?id=3852211496) | WitM's guns, turrets, bombs, and torpedoes. |
+| WitM-Hand-Weapons | [3850975169](https://steamcommunity.com/sharedfiles/filedetails/?id=3850975169) | The period rifles. |
+| WitM-Characters | [3857490469](https://steamcommunity.com/sharedfiles/filedetails/?id=3857490469) | The French and Italian soldiers. |
 
 ## Weapons, blocks, and vehicle parts
 
@@ -23,7 +26,6 @@
 | Boat Parts | [2685161727](https://steamcommunity.com/sharedfiles/filedetails/?id=2685161727) | Hulls and boat parts. |
 | Carrier Landing - Arrestor Cable and Tailhook | [2219683817](https://steamcommunity.com/sharedfiles/filedetails/?id=2219683817) | Landing planes on carriers. |
 | [CAP] Consty's Aircraft Pack | [2758773086](https://steamcommunity.com/sharedfiles/filedetails/?id=2758773086) | Aircraft blocks. |
-| Consty Aircraft Pack - Ordnance (Weaponcore) | [2881339118](https://steamcommunity.com/sharedfiles/filedetails/?id=2881339118) | Aircraft guns and bombs. |
 | Thin Wings, Plane Parts & Control Surfaces | [2612368868](https://steamcommunity.com/sharedfiles/filedetails/?id=2612368868) | Wings and plane parts. |
 | Plane Parts | [837058476](https://steamcommunity.com/sharedfiles/filedetails/?id=837058476) | Plane parts. |
 | Aerodynamic Control Surfaces | [800500312](https://steamcommunity.com/sharedfiles/filedetails/?id=800500312) | Movable control surfaces for planes. |
@@ -32,7 +34,6 @@
 | KONTAKT Ground Systems [WeaponCore] | [2930049835](https://steamcommunity.com/sharedfiles/filedetails/?id=2930049835) | Ground weapons. |
 | Tank Track Pack: Morue | [3225398014](https://steamcommunity.com/sharedfiles/filedetails/?id=3225398014) | Tank tracks. |
 | Tank Tracks Builder | [3209005014](https://steamcommunity.com/sharedfiles/filedetails/?id=3209005014) | Building tracked vehicles. |
-| SETB Handweapons | [3579180401](https://steamcommunity.com/sharedfiles/filedetails/?id=3579180401) | Hand weapons. |
 | AQD - Armor Expansion | [1939935505](https://steamcommunity.com/sharedfiles/filedetails/?id=1939935505) | Extra armor shapes. |
 | ArmourEssentials | [3660034986](https://steamcommunity.com/sharedfiles/filedetails/?id=3660034986) | Armor blocks. |
 | (IAP) Inconvenient Additions Pack | [2883075089](https://steamcommunity.com/sharedfiles/filedetails/?id=2883075089) | Blocks used by several vehicles. |

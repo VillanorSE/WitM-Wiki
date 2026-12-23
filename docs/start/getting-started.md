@@ -42,6 +42,15 @@ Press `=` for the war map. It shows ports, airfields, and vehicle depots, and wh
 paid jobs: click one, then click Accept. See
 [Contracts](fighting-the-war.md#contracts).
 
+### Read it again in game
+
+The **Start Here** tab of the war map shows these same steps. It opens by itself once if you have no side yet. Press `=`
+and click Start Here to read it again.
+
+### Set up your controls
+
+Your plane and ship controls are in the same menu: press `=` and open the **Settings** tab.
+
 ## 3. Get your first money and parts
 
 - **Salvage wrecks.** Wrecked cargo ships, corvettes, and destroyers lie partly sunk along the coasts. Their cargo holds

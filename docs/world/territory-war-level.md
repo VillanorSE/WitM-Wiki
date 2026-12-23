@@ -91,14 +91,14 @@ Each new level is announced once in chat.
 ### What each level brings
 
 Each ground vehicle unlocks at one War Level everywhere it appears. Depot stores are the exception: they sell
-their side's whole ground list at every level.
+their side's ground list, except the AB43, at every level.
 
 | From | At sea | In the air | On the ground and in stores |
 |---|---|---|---|
 | WL1 | Corvettes, cargo ships | Single MS.406 and Re.2000 fighters | AB41, Panhard 178; Fiat 626, Renault AHN |
 | WL2 | Destroyers (Spica, Francesco Crispi, Bougainville) | D.520, Re.2001, Ba.65, Ba.88, Breguet 693, Ro.43, Loire 130 | AB43, L6/40, R35; destroyers in port stores |
 | WL3 | Comandante Margottini, Le Triomphant | Attackers and bombers: FC.20, SM.79, Potez 630, V-156-F, MB.210 | M13/40, Somua S35; bombers in airfield stores |
-| WL4 | Cruisers: Trento, Émile Bertin, Algérie | Fighters come in flights of three; Ba.65 and Ba.88 in pairs | P26/40, Char B1 |
-| WL5 | Battleship Strasbourg, carriers Aquila and Béarn; destroyers in pairs, no more lone corvettes | | Strasbourg on sale at Green ports |
+| WL4 | Cruisers: Trento, Émile Bertin, Algérie | Fighters come in flights of three; Ba.65 and Ba.88 in pairs | P26/40, Char B1; Zara on sale at Gray ports |
+| WL5 | Battleship Strasbourg, carriers Aquila and Béarn; destroyers in pairs, no more lone corvettes | | Strasbourg, Béarn, Littorio, and Aquila on sale at ports |
 
 See [At Sea](../encounters/sea.md), [In the Air](../encounters/air.md) and [Rosters](../combat/rosters.md) for details.

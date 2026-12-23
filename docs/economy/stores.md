@@ -11,24 +11,24 @@
 
 | Store | Where | Sells | Buys |
 |---|---|---|---|
-| Port Goods | All 7 ports | Ice, ingots, Salvaged Ordnance, tier 2 and 3 tools, medkits, powerkits, bottles, SMLE rifle and clips | Ingots, Salvaged Ordnance, 8 basic components |
-| Port Vehicles | Gray and Green ports | That side's trucks, armored cars, ships, and cargo plane, by War Level | – |
+| Port Goods | All 7 ports | Ice, ingots, Salvaged Ordnance, tier 2 and 3 tools, medkits, powerkits, bottles, rifles and rifle ammo | Ingots, Salvaged Ordnance, 8 basic components |
+| Port Vehicles | Gray and Green ports | That side's truck, armored car, ships, seaplane, and cargo plane, some by War Level | – |
 | Valencia Vehicles | Valencia | The WL1 vehicles of both sides | – |
-| Airfield Vehicles | Owned airfields | That side's planes, by War Level | – |
-| Depot Vehicles | Owned depots | That side's trucks, armored cars, and tanks | – |
-| Factory | Plane and ground factories | The one vehicle that factory builds | – |
+| Airfield Vehicles | Owned airfields | That side's planes and seaplane, by War Level | – |
+| Depot Vehicles | Owned depots | That side's truck, armored car, and tanks | – |
+| Factory | Plane and ground factories | The vehicle that factory builds; ground factories also sell a truck | – |
 | Hangar | Hangars | Ju 52 (Gray) or F.222 (Green) | – |
-| Manufactory | Manufactory | 16 basic components, SMLE rifle and clips | The same 16 components, 8 ores |
-| Supply | Airfields, depots, factories, the large hangar | SMLE rifle and clips | 8 basic components, at 45–60% |
+| Manufactory | Manufactory | 16 basic components, rifles and rifle ammo | The same 16 components, 8 ores |
+| Supply | Airfields, depots, factories, the large hangar | rifles and rifle ammo | 8 basic components, at 45–60% |
 
 Vehicle prices are on [Rosters](../combat/rosters.md).
 
-### Ship deeds
+### Ship and seaplane deeds
 
-Ports sell ships as deeds, such as "Strasbourg (deed)".
-Carry the deed to the vehicle store at a port your side holds, or at Valencia, and type `/launch`. The ship appears
+Ships and seaplanes are sold as deeds, such as "Strasbourg (deed)".
+Carry the deed to the vehicle store at a port your side holds, or at Valencia, and type `/launch`. The vehicle appears
 afloat off the port, marked on your GPS, and the deed is used up. You can keep a deed or trade it; whoever holds it can
-launch the ship.
+launch it. A seaplane deed bought at an airfield is launched at a port too.
 
 ## Base prices
 
@@ -52,8 +52,10 @@ Prices below are base prices in Space Credits before the 115–135% (selling) or
     | Welder, grinder, drill (tier 3) | 11,672 | yes | |
     | Medkit, Powerkit | 1,000 | yes | |
     | Hydrogen or oxygen bottle | 500 | yes | |
-    | SMLE rifle | 100 | yes | |
-    | .303 clip | 5 | yes | |
+    | Lee-Enfield or Carcano rifle | 100 | yes | |
+    | Rifle ammo (8 rounds) | 5 | yes | |
+    | Boys anti-tank rifle | 400 | yes | |
+    | Anti-tank rifle ammo (5 rounds) | 15 | yes | |
 
     Ice is never bought: the Water Mod makes it free.
 

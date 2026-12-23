@@ -1,41 +1,67 @@
 # Weapons
 
 !!! abstract "Quick facts"
-    - All guns are **WeaponCore** weapons from period weapon packs, plus a few built for this scenario.
-    - Stronger guns cost **Military** or **Advanced Military Components** to build.
-    - How many guns a grid may mount, and of what calibre, is set by its [Ship Core](ship-cores.md#weapon-limits).
+    - All guns are **WeaponCore** weapons: WitM's own guns, plus period weapon packs for naval and ground guns.
+    - Machine guns and 20 mm guns count as **basic weapons** on your [Ship Core](ship-cores.md#weapon-limits).
+    - Some guns cost **Military** or **Advanced Military Components** to build.
     - Out-of-period weapons are hidden from the build menu.
 
 ## Where the guns come from
 
-| Domain | Pack |
+| Domain | From |
 |---|---|
-| Naval | Fletcher Armaments, Terran Titans WW2 Weapons Pack |
-| Air | Consty's Aircraft Pack Ordnance |
-| Ground | Yakobe's Machinations, KONTAKT Ground Systems |
-| Small arms | SETB Handweapons (the SMLE bolt-action rifle) |
+| Aircraft guns, turrets, bombs, torpedoes | WitM Block Weapons |
+| Naval guns | Fletcher Armaments, Terran Titans WW2 Weapons Pack, and the Strasbourg's 130 mm quad |
+| Ground guns | Yakobe's Machinations, KONTAKT Ground Systems |
+| Rifles | WitM Hand Weapons: Lee-Enfield No. 1 Mk III*, Carcano M91/38, and Boys anti-tank rifle |
 
-## Scenario guns
+## WitM guns
 
-These are built for War in the Mediterranean and ship in the WitM Block Weapons mod.
+| Gun | Fire rate | Muzzle speed | Notes | Special components |
+|---|---|---|---|---|
+| Fixed MG, 7.7 mm | 900 rounds/min | 730 m/s | Fires straight ahead; regular and offset | – |
+| Fixed HMG, 12.7 mm | 600 rounds/min | 760 m/s | Fires straight ahead; regular and offset | – |
+| Glazed turret, 7.5 to 7.92 mm | 900 rounds/min | 730 m/s | Manned plane turret under a glass dome | – |
+| Glazed turret, 12.7 mm | 600 rounds/min | 760 m/s | As above; holds 8 L of ammo | 2 Military |
+| Open tail-gun turret, 7.5 to 7.92 mm | 900 rounds/min | 730 m/s | Manned open mount, low or high | – |
+| Open tail-gun turret, 12.7 mm | 600 rounds/min | 760 m/s | As above; holds 8 L of ammo | 2 Military |
+| Twin Breda 38 | 800 rounds/min | 730 m/s | Twin machine gun in a hull ball mount; fires by itself out to 200 m | – |
+| Breda 20/65 cannon | 240 rounds/min | – | 20 mm fixed gun | 1 Military |
+| Breda 20/65 AA mount | 240 rounds/min | – | Anti-aircraft, out to 1,200 m; only the Armored Car core may carry it | 1 Military |
+| Puteaux SA 18 | 18 rounds/min | – | 37 mm fixed gun; a vehicle version arms the Renault R35 | 1 Military |
+| Breda 37/54 | 120 rounds/min | 800 to 820 m/s | 37 mm fixed gun, high explosive or armor-piercing | 4 Military |
+| 130 mm/45 Mle 1932 quad | 120 rounds/min | – | The Strasbourg's secondary battery | 14 Advanced Military |
 
-| Gun | Type | Notes |
+Manned turrets have no AI: a player sits in them and aims.
+
+## Bombs and torpedoes
+
+| Rack | Holds | Counts as, in your core's Special limit |
 |---|---|---|
-| Breda 20/65 mod. 35 | 20 mm; fixed gun (regular and offset) and AA turret | 240 rounds/min. AA turret engages aircraft out to 1,200 m. Fires the YM Small Caliber Magazine (M). Carried by the starter vehicles. |
-| Puteaux SA 18 | 37 mm fixed gun | 18 rounds/min, Sh.37 rounds. A vehicle version arms the Renault R35. |
-| 130 mm/45 Mle 1932 quad | 130 mm quadruple naval mount | The Strasbourg's secondary battery; AA shells with a timed fuse and semi-armour-piercing shells. |
-| Twin Breda 38 | 8 mm twin machine gun in a hull ball mount | 2 × 350 rounds/min. Plain plate or M13/40 housing. |
-| Glazed plane turret | 7.5 mm MAC 1934 or 12.7 mm Breda-SAFAT; regular and tall domes, centered and even mounts | Player-aimed bomber, attacker, and utility plane turret (no AI targeting), 600 rounds/min, 360° traverse, and -15° to +90° elevation. The 12.7 mm HMG variants cost 2 Military Components to build. Counts 1 toward the [Turrets limit](ship-cores.md#weapon-limits). |
+| 250 lb Dual Bomb Rack | Two 250 lb HE bombs | 1 |
+| 500 lb Bomb Rack | One 500 lb bomb, HE or AP | 1 |
+| 1000 lb Bomb Rack | One 1,000 lb bomb, HE or AP | 2 |
+| Torpedo Rack | One torpedo | 2 |
 
-!!! note "Next update"
-    The guns above are in the next Workshop update. See [What's New](../start/whats-new.md).
+HE (high explosive) breaks light armor and unarmored targets. AP (armor-piercing) goes through heavy armor. A direct
+hit on a large-grid deck does about this:
+
+| Bomb | Light armor (wide x deep, blocks) | Heavy armor |
+|---|---|---|
+| 250 HE | 3 x 1 | No hole; 7 hits on one spot break a block |
+| 500 HE | 4 x 3, narrowing at the bottom | No hole; 4 hits |
+| 1,000 HE | 4 to 5 x 3 | No hole; 2 hits |
+| 500 AP | 1 x 3 | 1 x 2 |
+| 1,000 AP | 1 x 5, 3 wide at the bottom | 1 x 3 |
+
+Bombs need about 1.2 m of fall to arm.
 
 ## Tech costs
 
 The Framework adds special components to strong blocks, so progression runs through salvage:
 
-- **Basic weapons:** most are basic components only. Every 20 mm gun except the Breda 20/65 costs 1 Military
-  Component.
+- **Basic weapons:** machine guns up to 8 mm cost only basic components. The Breda 20/65 costs 1 Military Component.
+  Larger anti-aircraft mounts cost 1 to 4.
 - **Weapons:** the lighter guns cost Military Components, the strongest Advanced Military Components.
 - **Ammunition:** the heaviest naval shells need **Salvaged Ordnance**.
 
@@ -43,6 +69,6 @@ See [Salvage and Special Components](../economy/salvage.md) for how to make them
 
 ## Things worth knowing
 
-- Tank main guns (the YtD CC54-38, the SC20-37, the SHA Sh.37 and the CAP 20 mm) also target soldiers on foot.
-- Fixed plane guns fire straight ahead in Mouse Control mode with the cockpit's fire button, while glazed plane turrets are player-aimed in traverse and elevation with no AI targeting.
+- Tank main guns (the YtD CC54-38, the SC20-37, the SHA Sh.37, and the CAP 20 mm) also target soldiers on foot.
+- Fixed plane guns fire straight ahead in Mouse Control mode with the cockpit's fire button.
 - NPC turrets run WeaponCore's own AI.

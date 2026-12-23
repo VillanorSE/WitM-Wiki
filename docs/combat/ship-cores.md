@@ -4,7 +4,7 @@
     - Every grid you build needs a **Ship Core**. The core sets its block count, PCU, dry mass, top speed, and how
       many of each functional block it may carry.
     - Utility cores, the Base, the Miner, Armored Car, Fighter, and Corvette cores cost only basic components.
-      Everything stronger needs [special components](../economy/salvage.md).
+      The rest need [special components](../economy/salvage.md).
     - Over the mass cap the grid is slowed and penalised; blocks over a limit don't work.
     - Some cores are capped per player and per faction (a carrier: 1 per player, 3 per faction).
 
@@ -16,6 +16,8 @@ on your grid and it shows, on its HUD and terminal, how close you are to each li
 Top speed is the cap for that class of grid. Max dry mass counts the build components of every block, not cargo,
 ammo, or fuel, so it works as an **armour budget**: you choose between thick plate and more guns.
 
+<!-- table:cores -->
+
 | Core | Max blocks | Max PCU | Max dry mass | Top speed | Per player / faction | Special components to build |
 |---|---|---|---|---|---|---|
 | Ground Utility | 1,500 | 6,000 | 80.0 t | 45 m/s | – / – | Basic only |
@@ -24,10 +26,10 @@ ammo, or fuel, so it works as an **armour budget**: you choose between thick pla
 | Medium Tank | 500 | 3,500 | 45.3 t | 30 m/s | 10 / 20 | 4 Military |
 | Heavy Tank | 650 | 4,500 | 80.5 t | 25 m/s | 5 / 10 | 4 Advanced Military |
 | Plane Utility | 3,000 | 12,000 | 100.0 t | 90 m/s | – / – | Basic only |
-| Fighter | 300 | 2,500 | 7.5 t | 147 m/s | 10 / 40 | Basic only |
-| Recon | 450 | 3,000 | 9.0 t | 135 m/s | 2 / 8 | 1 Military |
-| Attacker | 600 | 4,000 | 12.8 t | 121 m/s | 6 / 20 | 2 Military |
-| Bomber | 800 | 5,000 | 22.0 t | 118 m/s | 4 / 12 | 4 Advanced Military |
+| Fighter | 450 | 3,500 | 8.5 t | 147 m/s | 10 / 40 | Basic only |
+| Recon | 600 | 4,500 | 11.0 t | 135 m/s | 2 / 8 | 1 Military |
+| Attacker | 600 | 4,500 | 12.8 t | 121 m/s | 6 / 20 | 2 Military |
+| Bomber | 800 | 5,500 | 22.0 t | 118 m/s | 4 / 12 | 4 Advanced Military |
 | Naval Utility | 4,000 | 15,000 | 1,000.0 t | 18 m/s | – / – | Basic only |
 | Corvette | 650 | 4,000 | 218.0 t | 22 m/s | 3 / 15 | Basic only |
 | Destroyer | 1,500 | 8,000 | 890.0 t | 45 m/s | 3 / 15 | 40 Military |
@@ -38,6 +40,11 @@ ammo, or fuel, so it works as an **armour budget**: you choose between thick pla
 | Base | 6,000 | 20,000 | – | static | – / 2 | Basic only |
 | Outpost | 1,200 | 6,000 | – | static | – / 8 | 4 Industrial |
 | Miner | 100 | 1,500 | – | static | – / 16 | Basic only |
+
+<!-- /table -->
+
+**Battleships** depend on the size of your faction: every faction may have 2, and from 3 members on it may have 1 per
+member, up to 5. You must be in a faction to have one.
 
 ## Weapon limits
 
@@ -51,33 +58,43 @@ also counts toward **Weapons**.
 | Heavy | 203 mm | 84 mm and up |
 | Capital | 254 mm and up | |
 
-**Basic weapons** are the lightest guns, such as machine guns, and have their own count. **Special** covers the
-remaining weapon blocks; the core's terminal lists which blocks fall in each group.
+**Basic weapons** are the lightest guns, machine guns and 20 mm guns, and have their own count. **Special** covers
+bomb racks, torpedo racks, and a few other weapon blocks; a 1,000 lb bomb rack or a torpedo rack counts as 2.
+**Turrets** caps manned plane turrets. The core's terminal lists which blocks fall in each group.
 
-| Core | Basic weapons | Weapons | Medium | Heavy | Capital | Special |
-|---|---|---|---|---|---|---|
-| Ground Utility | 1 | 0 | – | – | – | 0 |
-| Armored Car | 2 | 1 | 1 | 0 | – | 0 |
-| Light Tank | 3 | 1 | 0 | 0 | – | 0 |
-| Medium Tank | 4 | 2 | 2 | 0 | – | 0 |
-| Heavy Tank | 5 | 3 | 2 | 1 | – | 1 |
-| Plane Utility | 3 | 0 | – | – | – | 0 |
-| Fighter | 5 | 1 | – | – | – | 0 |
-| Recon | 3 | 0 | – | – | – | 0 |
-| Attacker | 8 | 2 | – | – | – | 4 |
-| Bomber | 3 | 1 | – | – | – | 4 |
-| Naval Utility | 6 | 2 | 0 | 0 | 0 | 0 |
-| Corvette | 9 | 3 | 0 | 0 | 0 | 0 |
-| Destroyer | 16 | 6 | 0 | 0 | 0 | 6 |
-| Cruiser | 20 | 12 | 12 | 0 | 0 | 5 |
-| Heavy Cruiser | 24 | 20 | 6 | 4 | 0 | 5 |
-| Battleship | 36 | 24 | 12 | 4 | 4 | 8 |
-| Carrier | 44 | 20 | 0 | 0 | 0 | 5 |
-| Base | 24 | 8 | 8 | 2 | 0 | 0 |
-| Outpost | 8 | 4 | 2 | 1 | 0 | 0 |
-| Miner | 0 | 0 | – | – | – | 0 |
+<!-- table:core-weapons -->
+
+| Core | Basic weapons | Weapons | Medium | Heavy | Capital | Special | Turrets | AA mounts |
+|---|---|---|---|---|---|---|---|---|
+| Ground Utility | 1 | 0 | – | – | – | 0 | 0 | 0 |
+| Armored Car | 2 | 1 | 1 | 0 | – | 0 | 0 | 1 |
+| Light Tank | 3 | 1 | 0 | 0 | – | 0 | 0 | 0 |
+| Medium Tank | 4 | 2 | 2 | 0 | – | 0 | 0 | 0 |
+| Heavy Tank | 5 | 3 | 2 | 1 | – | 1 | 0 | 0 |
+| Plane Utility | 3 | 0 | – | – | – | 0 | 2 | 0 |
+| Fighter | 5 | 1 | – | – | – | 0 | 0 | 0 |
+| Recon | 2 | 0 | – | – | – | 0 | 1 | 0 |
+| Attacker | 8 | 2 | – | – | – | 4 | 2 | 0 |
+| Bomber | 3 | 1 | – | – | – | 4 | 5 | 0 |
+| Naval Utility | 6 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Corvette | 9 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Destroyer | 16 | 6 | 0 | 0 | 0 | 6 | 0 | 0 |
+| Cruiser | 20 | 12 | 12 | 0 | 0 | 5 | 0 | 0 |
+| Heavy Cruiser | 24 | 20 | 6 | 4 | 0 | 5 | 0 | 0 |
+| Battleship | 36 | 24 | 12 | 4 | 4 | 8 | 0 | 0 |
+| Carrier | 44 | 20 | 0 | 0 | 0 | 5 | 0 | 0 |
+| Base | 24 | 8 | 8 | 2 | 0 | 0 | 0 | 0 |
+| Outpost | 8 | 4 | 2 | 1 | 0 | 0 | 0 | 0 |
+| Miner | 0 | 0 | – | – | – | 0 | 0 | 0 |
+
+<!-- /table -->
+
+**Turrets** also counts the open tail-gun turrets. **AA mounts** are the small-grid anti-aircraft guns, such as the
+Breda 20/65 AA mount. 20 mm guns count as basic weapons.
 
 ## Propulsion and other blocks
+
+<!-- table:core-other -->
 
 | Core | Propellers | Engines | Wheels | Gyros | Batteries | Seats | Cargo | Safe zones | Siege drives |
 |---|---|---|---|---|---|---|---|---|---|
@@ -97,10 +114,12 @@ remaining weapon blocks; the core's terminal lists which blocks fall in each gro
 | Cruiser | 10 | 24 | – | 4 | 7 | – | 36 | 0 | 0 |
 | Heavy Cruiser | 10 | 24 | – | 5 | 8 | – | 40 | 0 | 1 |
 | Battleship | 10 | 22 | – | 7 | 7 | – | 45 | 0 | 1 |
-| Carrier | 10 | 16 | – | 6 | 10 | – | 48 | 0 | 1 |
+| Carrier | 10 | 16 | – | 5 | 10 | – | 48 | 0 | 1 |
 | Base | – | 3 | – | – | 8 | – | 24 | 1 | 0 |
 | Outpost | – | 1 | – | – | 2 | – | 8 | 0 | 1 |
 | Miner | – | 1 | – | – | 1 | – | 5 | 0 | 0 |
+
+<!-- /table -->
 
 Naval cores may carry no navigation computers.
 

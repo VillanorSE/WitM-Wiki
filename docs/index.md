@@ -20,8 +20,7 @@ to a warship, and the war around you escalates as everyone fights.
 [Mod List](reference/mod-list.md){ .md-button }
 
 !!! info "Which version this wiki describes"
-    Checked against the mod's development build of **2026-11-21**, which is newer than the last Workshop update
-    (1.2.2, 2026-11-08). Items marked *next update* on [What's New](start/whats-new.md) are not on the Workshop yet.
+    Checked against the Campaign 1 mod files of **23 December 2026**.
 
 ## Pages
 

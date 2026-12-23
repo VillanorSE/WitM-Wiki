@@ -45,7 +45,9 @@ optional and not used by the scenario's planes.
 
 ## Ship handling
 
-!!! note "Next update"
+Your ship and plane controls are set in the war map (`=`), on the Settings tab.
+
+!!! note "Ships on water"
     Ships on water go where the bow points. A keel stops most sideways drift, and near 15 degrees between the bow and
     the travel path the ship stops turning further away from it. How fast a ship turns still depends on its rudders,
     gyros, weight, and length. Only a server admin can turn this off.
@@ -55,7 +57,7 @@ optional and not used by the scenario's planes.
 
 ## Ship Control
 
-!!! note "Next update"
+!!! note "For large ships"
     A Programmable Block script for large ships: **W/S** step the throttle, **A/D** turn, and the ship holds itself
     level. The throttle setting shows on your HUD (needs the Text HUD API mod, already pulled in).
 
