@@ -6,6 +6,17 @@
     - Some guns cost **Military** or **Advanced Military Components** to build.
     - Out-of-period weapons are hidden from the build menu.
 
+!!! warning "Launch values (26 December)"
+    Until launch the Workshop mods differ:
+
+    - 7.5 to 7.92 mm machine guns, including the Breda 38, fire slower rounds: 550 m/s (730 m/s at launch).
+    - 12.7 mm machine guns: 730 m/s (760 m/s at launch).
+    - Bombs do less damage.
+    - There is no Torpedo Rack yet. It arrives at launch and is not yet tested in game.
+
+    Don't use guns or bomb mounts from Consty Aircraft Pack - Ordnance: that mod
+    [leaves at launch](../reference/mod-list.md#leaving-at-launch).
+
 ## Where the guns come from
 
 | Domain | From |
@@ -41,7 +52,7 @@ Manned turrets have no AI: a player sits in them and aims.
 | 250 lb Dual Bomb Rack | Two 250 lb HE bombs | 1 |
 | 500 lb Bomb Rack | One 500 lb bomb, HE or AP | 1 |
 | 1000 lb Bomb Rack | One 1,000 lb bomb, HE or AP | 2 |
-| Torpedo Rack | One torpedo | 2 |
+| Torpedo Rack (at launch, not yet tested) | One torpedo | 2 |
 
 HE (high explosive) breaks light armor and unarmored targets. AP (armor-piercing) goes through heavy armor. A direct
 hit on a large-grid deck does about this:
@@ -69,6 +80,6 @@ See [Salvage and Special Components](../economy/salvage.md) for how to make them
 
 ## Things worth knowing
 
-- Tank main guns (the YtD CC54-38, the SC20-37, the SHA Sh.37, and the CAP 20 mm) also target soldiers on foot.
+- Tank main guns (the YtD CC54-38, the SC20-37, the SHA Sh.37) also target soldiers on foot.
 - Fixed plane guns fire straight ahead in Mouse Control mode with the cockpit's fire button.
 - NPC turrets run WeaponCore's own AI.

@@ -51,6 +51,10 @@
 
 ## Air
 
+!!! warning "Launch prices (26 December)"
+    Three prices are lower until launch: both SM.79 bombers sell for 4,100,000 (8,175,000 at launch) and the Breguet 693
+    for 1,400,000 (2,075,000 at launch). Torpedoes arrive at launch and are not yet tested in game.
+
 <!-- table:air -->
 
 | Vehicle | Side | Class | Base price | Sold at |

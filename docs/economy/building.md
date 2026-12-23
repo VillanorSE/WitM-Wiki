@@ -6,6 +6,9 @@
     - Every grid needs a [Ship Core](../combat/ship-cores.md) to work.
     - Player planes get **Flight Assist** by default. Large ships can use the **Ship Control** script.
 
+!!! danger "Do not build with Consty Aircraft Pack - Ordnance"
+    That mod leaves the server at launch (26 December). See the [block list](../reference/mod-list.md#leaving-at-launch).
+
 ## The build menu
 
 The G menu is reorganised when the world loads. Tabs, in order:
@@ -47,7 +50,7 @@ optional and not used by the scenario's planes.
 
 Your ship and plane controls are set in the war map (`=`), on the Settings tab.
 
-!!! note "Ships on water"
+!!! note "Ships on water (not yet tested by a player)"
     Ships on water go where the bow points. A keel stops most sideways drift, and near 15 degrees between the bow and
     the travel path the ship stops turning further away from it. How fast a ship turns still depends on its rudders,
     gyros, weight, and length. Only a server admin can turn this off.
@@ -65,7 +68,7 @@ Your ship and plane controls are set in the war map (`=`), on the Settings tab.
     halt. To let small tilts be, run it with "deadzone 3" (or "deadzone+" / "deadzone-").
 
     **A/D** also fire your side thrusters. For docking, run the script with "dock": **A/D** then only strafe, and the
-    ship does not turn. Run "dock" again to steer.
+    ship does not turn. Run "dock" again to steer. Docking mode is not yet tested in play.
 
     Ship rudders (TT Naval Blocks) will only work where a rudder belongs: in the rear 25% of the hull, in the
     water, with open water behind or below. A rudder that fails switches off and says why in its terminal info.

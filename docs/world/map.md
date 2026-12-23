@@ -20,7 +20,7 @@ off (see [Mod List](../reference/mod-list.md)).
 
 Press `=` to open the war map. It shows ports, airfields, and vehicle depots, who holds them, and the territories (`T`
 shows or hides them). Scroll to zoom and drag to move. Its other tabs hold contracts, War Score (who fights for each side, and the war news), and
-your plane and ship settings, and Start Here. Change the key with `/map key`, for example `/map key M`.
+your plane and ship settings, and Start Here (from launch on 26 December). Change the key with `/map key`, for example `/map key M`.
 
 ## Map of the planet
 

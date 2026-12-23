@@ -8,6 +8,25 @@
     - Over the mass cap the grid is slowed and penalised; blocks over a limit don't work.
     - Some cores are capped per player and per faction (a carrier: 1 per player, 3 per faction).
 
+!!! warning "These are the launch values (26 December)"
+    Build to the numbers on this page. The mods on the Workshop today still enforce these older ones:
+
+    | What | Today | From launch |
+    |---|---|---|
+    | Fighter: max blocks | 300 | 450 |
+    | Fighter: max dry mass | 7.5 t | 8.5 t |
+    | Fighter: max PCU | 2,500 | 3,500 |
+    | Recon: max PCU | 4,000 | 4,500 |
+    | Attacker: max PCU | 4,000 | 4,500 |
+    | Bomber: max PCU | 5,000 | 5,500 |
+    | Plane Utility: speed boost | on | off |
+    | Recon: forced broadcast range | 1,500 m | 500 m |
+
+    The Torpedo Rack arrives at launch and is not yet tested in game.
+
+!!! danger "Do not build with Consty Aircraft Pack - Ordnance"
+    That mod leaves the server at launch, and its blocks leave with it. See the [block list](../reference/mod-list.md#leaving-at-launch).
+
 The cores come from the Ship Core Framework mod; War in the Mediterranean supplies its own set. Place the core block
 on your grid and it shows, on its HUD and terminal, how close you are to each limit.
 
@@ -98,26 +117,57 @@ Breda 20/65 AA mount. 20 mm guns count as basic weapons.
 
 | Core | Propellers | Engines | Wheels | Gyros | Batteries | Seats | Cargo | Safe zones | Siege drives |
 |---|---|---|---|---|---|---|---|---|---|
-| Ground Utility | – | 3 | 10 | 2 | 6 | 12 | 18 | 0 | 0 |
-| Armored Car | – | 2 | 6 | 1 | 2 | 3 | 5 | 0 | 0 |
-| Light Tank | – | 1 | 14 | 1 | 3 | 3 | 5 | 0 | 0 |
-| Medium Tank | – | 2 | 20 | 2 | 4 | 4 | 8 | 0 | 0 |
-| Heavy Tank | – | 2 | 24 | 2 | 4 | 5 | 8 | 0 | 0 |
-| Plane Utility | 4 | 6 | – | 1 | 8 | 10 | 21 | 0 | 0 |
-| Fighter | 2 | 2 | – | 1 | 2 | 2 | 6 | 0 | 0 |
-| Recon | 2 | 2 | – | 1 | 2 | 4 | 4 | 0 | 0 |
-| Attacker | 3 | 4 | – | 1 | 3 | 4 | 8 | 0 | 0 |
-| Bomber | 3 | 4 | – | 1 | 4 | 5 | 10 | 0 | 0 |
-| Naval Utility | 7 | 16 | – | 3 | 8 | – | 15 | 0 | 0 |
-| Corvette | 5 | 2 | – | 2 | 2 | – | 4 | 0 | 0 |
-| Destroyer | 6 | 4 | – | 3 | 4 | – | 10 | 0 | 0 |
-| Cruiser | 10 | 24 | – | 4 | 7 | – | 36 | 0 | 0 |
-| Heavy Cruiser | 10 | 24 | – | 5 | 8 | – | 40 | 0 | 1 |
-| Battleship | 10 | 22 | – | 7 | 7 | – | 45 | 0 | 1 |
-| Carrier | 10 | 16 | – | 5 | 10 | – | 48 | 0 | 1 |
-| Base | – | 3 | – | – | 8 | – | 24 | 1 | 0 |
-| Outpost | – | 1 | – | – | 2 | – | 8 | 0 | 1 |
-| Miner | – | 1 | – | – | 1 | – | 5 | 0 | 0 |
+| Ground Utility | 0 | 3 | 10 | 2 | 6 | 12 | 18 | 0 | 0 |
+| Armored Car | 0 | 2 | 6 | 1 | 2 | 3 | 5 | 0 | 0 |
+| Light Tank | 0 | 1 | 14 | 1 | 3 | 3 | 5 | 0 | 0 |
+| Medium Tank | 0 | 2 | 20 | 2 | 4 | 4 | 8 | 0 | 0 |
+| Heavy Tank | 0 | 2 | 24 | 2 | 4 | 5 | 8 | 0 | 0 |
+| Plane Utility | 4 | 6 | 0 | 1 | 8 | 10 | 21 | 0 | 0 |
+| Fighter | 2 | 2 | 0 | 1 | 2 | 2 | 6 | 0 | 0 |
+| Recon | 2 | 2 | 0 | 1 | 2 | 4 | 4 | 0 | 0 |
+| Attacker | 3 | 4 | 0 | 1 | 3 | 4 | 8 | 0 | 0 |
+| Bomber | 3 | 4 | 0 | 1 | 4 | 5 | 10 | 0 | 0 |
+| Naval Utility | 7 | 16 | 0 | 3 | 8 | – | 15 | 0 | 0 |
+| Corvette | 5 | 2 | 0 | 2 | 2 | – | 4 | 0 | 0 |
+| Destroyer | 6 | 4 | 0 | 3 | 4 | – | 10 | 0 | 0 |
+| Cruiser | 10 | 24 | 0 | 4 | 7 | – | 36 | 0 | 0 |
+| Heavy Cruiser | 10 | 24 | 0 | 5 | 8 | – | 40 | 0 | 1 |
+| Battleship | 10 | 22 | 0 | 7 | 7 | – | 45 | 0 | 1 |
+| Carrier | 10 | 16 | 0 | 5 | 10 | – | 48 | 0 | 1 |
+| Base | 0 | 3 | 0 | – | 8 | – | 24 | 1 | 0 |
+| Outpost | – | 1 | 0 | – | 2 | – | 8 | 0 | 1 |
+| Miner | 0 | 1 | 0 | 0 | 1 | – | 5 | 0 | 0 |
+
+<!-- /table -->
+
+**Wheels** above means ground-vehicle wheels. Plane wheels are counted below.
+
+## Other block limits
+
+<!-- table:core-more -->
+
+| Core | Plane wheels | Connectors | Medical | Smoke and flares | Pistons | Production | Tools | Air vents | Wind turbines | Grid storage | Recon camera |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ground Utility | 0 | 2 | 1 | 2 | 3 | 4 | 2 | – | 1 | 0 | 0 |
+| Armored Car | 0 | 1 | 1 | 2 | – | 0 | 0 | – | 0 | 0 | 0 |
+| Light Tank | 0 | 1 | 1 | 2 | – | 0 | 0 | – | 0 | 0 | 0 |
+| Medium Tank | 0 | 1 | 1 | 2 | – | 0 | 0 | – | 0 | 0 | 0 |
+| Heavy Tank | 0 | 1 | 2 | 3 | – | 0 | 0 | – | 0 | 0 | 0 |
+| Plane Utility | 5 | 2 | 1 | 2 | – | 2 | 0 | – | 2 | 0 | 0 |
+| Fighter | 3 | 1 | 0 | 2 | – | 0 | 0 | – | 0 | 0 | 0 |
+| Recon | 3 | 1 | 0 | 2 | – | 0 | 0 | – | 0 | 0 | 1 |
+| Attacker | 3 | 1 | 1 | 2 | – | 0 | 0 | – | 0 | 0 | 0 |
+| Bomber | 5 | 2 | 1 | 2 | 1 | 0 | 0 | – | 0 | 0 | 0 |
+| Naval Utility | 0 | 4 | 4 | 2 | 3 | 8 | 8 | 4 | 10 | 4 | 0 |
+| Corvette | 0 | 1 | 1 | 2 | 1 | 2 | 0 | 3 | 1 | 1 | 0 |
+| Destroyer | 0 | 2 | 3 | 4 | 1 | 1 | 0 | 4 | 1 | 1 | 0 |
+| Cruiser | 0 | 2 | 4 | 4 | 1 | 1 | 0 | 6 | 1 | 1 | 0 |
+| Heavy Cruiser | 0 | 2 | 4 | 4 | 1 | 1 | 0 | 7 | 1 | 1 | 0 |
+| Battleship | 0 | 2 | 4 | 5 | 1 | 1 | 0 | 7 | 1 | 3 | 0 |
+| Carrier | 0 | 2 | 4 | 4 | 4 | 1 | 0 | 7 | 1 | 5 | 0 |
+| Base | 0 | 6 | 4 | 0 | 3 | 12 | 6 | – | 10 | 8 | 0 |
+| Outpost | 0 | 2 | 2 | 0 | 3 | 4 | 2 | – | 4 | 2 | 0 |
+| Miner | 0 | 2 | 0 | 0 | 0 | 0 | 0 | – | 4 | 0 | 0 |
 
 <!-- /table -->
 

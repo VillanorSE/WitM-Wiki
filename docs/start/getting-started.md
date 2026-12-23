@@ -38,13 +38,15 @@ Allied installations let you trade and buy vehicles, and their turrets and soldi
 
 ### Find work
 
+Contracts are not yet tested in game from start to finish.
+
 Press `=` for the war map. It shows ports, airfields, and vehicle depots, and who holds them. The Contracts tab lists
 paid jobs: click one, then click Accept. See
 [Contracts](fighting-the-war.md#contracts).
 
 ### Read it again in game
 
-The **Start Here** tab of the war map shows these same steps. It opens by itself once if you have no side yet. Press `=`
+From launch on 26 December, the **Start Here** tab of the war map shows these same steps. It opens by itself once if you have no side yet. Press `=`
 and click Start Here to read it again.
 
 ### Set up your controls

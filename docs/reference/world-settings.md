@@ -22,7 +22,7 @@ World drag is raised so planes slow down without thrust.
 ## Ship Core Framework
 
 - Ship Core is on for players and NPC grids are exempt.
-- The SCF speed boost is off on every WitM core.
+- The SCF speed boost is off on every WitM core from launch on 26 December. Until then the Plane Utility core still allows it.
 - The world must have the **No Core** profile selected (admin: `/core select No Core`), or planes without a core
   can't be flown.
 

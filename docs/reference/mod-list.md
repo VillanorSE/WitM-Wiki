@@ -3,6 +3,7 @@
 !!! abstract "Quick facts"
     - The server's mods are listed here.
     - You don't need to add anything yourself: Space Engineers downloads the server's mods when you join.
+    - Three mods [leave at launch](#leaving-at-launch). Don't build with them.
 
 ## The scenario
 
@@ -39,8 +40,8 @@
 | (IAP) Inconvenient Additions Pack | [2883075089](https://steamcommunity.com/sharedfiles/filedetails/?id=2883075089) | Blocks used by several vehicles. |
 | Yakobe's Machinations | [3431829641](https://steamcommunity.com/sharedfiles/filedetails/?id=3431829641) | Blocks used by several vehicles. |
 | VAP - Vehicles Addon Pack | [3409154935](https://steamcommunity.com/sharedfiles/filedetails/?id=3409154935) | Vehicle blocks. |
-| AE NPC Dummies - Interactable NPC Blocks | [2289675817](https://steamcommunity.com/sharedfiles/filedetails/?id=2289675817) | NPC figure blocks. |
 | Pipelines | [2499720849](https://steamcommunity.com/sharedfiles/filedetails/?id=2499720849) | Pipeline blocks. |
+| Modified Modular Airfield Runway | [2686769006](https://steamcommunity.com/sharedfiles/filedetails/?id=2686769006) | Runway blocks. |
 
 ## World rules
 
@@ -56,6 +57,9 @@
 | Disabled Collision Damage - Vehicles & Players | [3252194102](https://steamcommunity.com/sharedfiles/filedetails/?id=3252194102) | No damage from bumping into vehicles. |
 | Resource Nodes Filters | [3422654770](https://steamcommunity.com/sharedfiles/filedetails/?id=3422654770) | Resource node settings. |
 | Gauge's Grid Garage | [1893742731](https://steamcommunity.com/sharedfiles/filedetails/?id=1893742731) | Stores your ship in a Grid Garage block and brings it back later. |
+| GVK11 Siegeable Safe Zones | [3605260551](https://steamcommunity.com/sharedfiles/filedetails/?id=3605260551) | Safe zones that can be besieged. |
+| GVK FSZ - FactionSafeZones | [1502020913](https://steamcommunity.com/sharedfiles/filedetails/?id=1502020913) | Faction safe zones. |
+| GV MnM - super mega experimental | [3038342658](https://steamcommunity.com/sharedfiles/filedetails/?id=3038342658) | Extra automation blocks. |
 
 ## Frameworks
 
@@ -71,11 +75,11 @@ These run the systems above; you never use them directly.
 | Bot_spawner | [2336089504](https://steamcommunity.com/sharedfiles/filedetails/?id=2336089504) | Bot models for AiEnabled. |
 | ModAdjusterV2 | [3017795356](https://steamcommunity.com/sharedfiles/filedetails/?id=3017795356) | Applies the Framework's tech costs. |
 | Tank Tracks Framework & API | [3208995513](https://steamcommunity.com/sharedfiles/filedetails/?id=3208995513) | Runs tank tracks. |
-| Scope Framework | [2754014019](https://steamcommunity.com/sharedfiles/filedetails/?id=2754014019) | Weapon scopes. |
 | Definition Extension API | [2756894170](https://steamcommunity.com/sharedfiles/filedetails/?id=2756894170) | Support library for other mods. |
 | [Mexpex] Thruster FX - Framework | [2844945145](https://steamcommunity.com/sharedfiles/filedetails/?id=2844945145) | Thruster effects. |
 | Text HUD API | [758597413](https://steamcommunity.com/sharedfiles/filedetails/?id=758597413) | On-screen text for other mods. |
 | Fix LCD support | [2989537125](https://steamcommunity.com/sharedfiles/filedetails/?id=2989537125) | LCD fix for other mods. |
+| Rich HUD Master | [1965654081](https://steamcommunity.com/sharedfiles/filedetails/?id=1965654081) | On-screen menus for other mods. |
 
 ## Quality of life
 
@@ -89,11 +93,41 @@ These run the systems above; you never use them directly.
 | AutoCloseDoors | [1843256487](https://steamcommunity.com/sharedfiles/filedetails/?id=1843256487) | Doors close on their own. |
 | GV Inventory Sorter/Assembly Quota | [3082595868](https://steamcommunity.com/sharedfiles/filedetails/?id=3082595868) | Sorts inventories and keeps stock topped up. |
 | Leak Finder | [3170315974](https://steamcommunity.com/sharedfiles/filedetails/?id=3170315974) | Finds air leaks. |
+| Slimmer Characters | [3427773206](https://steamcommunity.com/sharedfiles/filedetails/?id=3427773206) | Slimmer character models. |
+
+## Leaving at launch
+
+!!! danger "Do not build with Consty Aircraft Pack - Ordnance"
+    These three mods are on the server today and leave at launch on **26 December**. Blocks from a removed mod disappear
+    from your grid.
+
+| Mod | Workshop | What goes with it |
+|---|---|---|
+| Consty Aircraft Pack - Ordnance (Weaponcore) - LEAVING | [2881339118](https://steamcommunity.com/sharedfiles/filedetails/?id=2881339118) | Its blocks: listed below. |
+| Scope Framework - LEAVING | [2754014019](https://steamcommunity.com/sharedfiles/filedetails/?id=2754014019) | Weapon scopes. |
+| SETB Handweapons - LEAVING | [3579180401](https://steamcommunity.com/sharedfiles/filedetails/?id=3579180401) | Its hand weapons, including its rifle. WitM Hand Weapons replaces them. |
+
+Consty's **Aircraft Pack** itself stays. Only the **Ordnance** add-on leaves.
+
+### Consty Ordnance blocks not to use
+
+- **Guns and ammo feed:** 20mm Aircraft Autocannon, 20mm Aircraft Autocannon Offset, 40mm Aircraft Cannon, 50 Cal Machinegun, 57mm Aircraft Cannon, 75mm Aircraft Cannon, Ammo Drum (CAP), Ammo Feed Conveyor.
+- **Wing-mounted 20 mm autocannons:** every Wing Embedded, Slim Wing Embedded, and Slim Wing Embedded Rounded 20mm Autocannon, in all left, right, and offset versions.
+- **Bomb, torpedo, and missile mounts:** 1000lb Bomb Mount, 1000lb Bomb Mount (Self Destroying), 250lb Dual Bomb Mount, AGM-114 Hellfire Double Mount, AGM-114 Hellfire Quad Mount, AGM-114 Hellfire Single Mount, Hellfire Single Mount (Component Type), Torpedo Hardpoint, Torpedo Hardpoint (Component Type).
+- **Missile pylons:** Decorative - B-8M1 Rocket Pod (Pylon), Missile Pylon Base, Missile Pylon Hinge Base, Missile Pylon Hinge Base Offset, Missile Pylon Hinge Head, Missile Pylon Tip, Missile Tube Wing.
+- **Gimbal rotors:** Advanced Gimbal Rotor, Advanced Gimbal Rotor Head, Advanced Thin Gimbal Rotor.
+- **Other:** AESA Radar (WC), Decorative - B-8M1 Rocket Pod, Decorative - Gunpod, Decorative - Gunpod Offset, Empty Weapon, Fighter HUD Tracker, JATO Hydrogen Tank, Smoke Launcher (CAP), Smoke Launcher Centered (CAP), Wingtip Contrail Generator, Wingtip Contrail Generator Offset Left, Wingtip Contrail Generator Offset Right, Wingtip Contrail Generator SlimWing, Wingtip Contrail Generator SlimWing Offset Left, Wingtip Contrail Generator SlimWing Offset Right.
+
+Its other blocks, mostly modern missiles, rocket pods, and rotary cannons, are already disabled for players.
+
+## Optional extras
+
+These are in the WitM Steam collection. The server's world does not load them today.
+
+| Mod | Workshop | What it does |
+|---|---|---|
+| Paint Gun | [500818376](https://steamcommunity.com/sharedfiles/filedetails/?id=500818376) | Paint blocks with a spray gun. |
 | Camera Panning | [806331071](https://steamcommunity.com/sharedfiles/filedetails/?id=806331071) | Rotate the camera view. |
-| Friendly Nametags | [1881448693](https://steamcommunity.com/sharedfiles/filedetails/?id=1881448693) | Name tags over players. |
 | Suit Toggles (while in a cockpit) | [1866795892](https://steamcommunity.com/sharedfiles/filedetails/?id=1866795892) | Suit controls while seated. |
 | InFlightButtons | [1874524300](https://steamcommunity.com/sharedfiles/filedetails/?id=1874524300) | Buttons usable from a cockpit. |
 | Sneaky Sounds - Quieter Tools | [1662953858](https://steamcommunity.com/sharedfiles/filedetails/?id=1662953858) | Quieter tools. |
-| Slimmer Characters | [3427773206](https://steamcommunity.com/sharedfiles/filedetails/?id=3427773206) | Slimmer character models. |
-
-Descriptions for Friendly Nametags, Suit Toggles, InFlightButtons, Sneaky Sounds, Slimmer Characters, Leak Finder, and

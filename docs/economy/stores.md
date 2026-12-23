@@ -23,6 +23,9 @@
 
 Vehicle prices are on [Rosters](../combat/rosters.md).
 
+!!! note "Until launch (26 December)"
+    Stores still sell the rifle from SETB Handweapons, a mod that leaves at launch, not the new Lee-Enfield.
+
 ### Ship and seaplane deeds
 
 Ships and seaplanes are sold as deeds, such as "Strasbourg (deed)".
