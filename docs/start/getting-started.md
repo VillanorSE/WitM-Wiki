@@ -3,7 +3,7 @@
 !!! abstract "Quick facts"
     - You spawn on the planet in a respawn truck: the **Fiat 626** (Italian) or the **Renault AHN** (French). Each
       has a 15-minute cooldown.
-    - Pick an NPC faction to ally with early. A faction leader types `/alliance GRAY` or `/alliance GREEN`.
+    - Do three things first: make a faction, pick a side with `/alliance`, and press `=` for the map and contracts.
     - Combat, salvage, and trade are all viable paths to better Ship Cores and better vehicles.
     - Advanced military cores need special components you salvage.
 
@@ -12,18 +12,35 @@
 Choose a respawn truck at the spawn screen. Both are utility trucks with no weapons worth mentioning. They carry
 enough to start a small base. To get around more easily, drive to a road: roads link every port, airfield, and depot on the planet, and NPC supply convoys use them too.
 
-## 2. Pick a side
+## 2. Make a faction, pick a side, find work
 
-New player factions start hostile to both Gray and Green. To join a side, your faction leader types one of these in
-chat:
+Italy (Gray) and France (Green) are at war. Three steps put you in it.
+
+### Make a faction
+
+Press `K`, open the Factions tab, and click Create. You need a faction even if you play alone. To play with friends,
+join their faction instead; you then fight for the side it has chosen.
+
+### Pick a side
+
+Press `Enter` and type one of these:
 
 ```
 /alliance GRAY
 /alliance GREEN
 ```
 
-You become allied to that side and an enemy of the other. Allied installations let you trade and buy vehicles, and
-their turrets and soldiers leave you alone. See [Factions and Sides](../world/factions.md).
+`GRAY` is Italy and `GREEN` is France. Your side becomes your friend and the other side your enemy. Until you pick, both
+sides treat your faction as an enemy. Only the faction's founder or a leader can pick, and only once.
+
+Allied installations let you trade and buy vehicles, and their turrets and soldiers leave you alone. See
+[Factions and Sides](../world/factions.md).
+
+### Find work
+
+Press `=` for the war map. It shows ports, airfields, and vehicle depots, and who holds them. The Contracts tab lists
+paid jobs: click one, then click Accept. See
+[Contracts](fighting-the-war.md#contracts).
 
 ## 3. Get your first money and parts
 

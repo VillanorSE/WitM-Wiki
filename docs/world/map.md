@@ -16,6 +16,12 @@ savanna and sand in North Africa.
 There is atmosphere and gravity but no space content. The vanilla planets, encounters, and cargo ships are switched
 off (see [Mod List](../reference/mod-list.md)).
 
+## The war map in game
+
+Press `=` to open the war map. It shows ports, airfields, and vehicle depots, who holds them, and the territories (`T`
+shows or hides them). Scroll to zoom and drag to move. Its other tabs hold contracts, War Score (who fights for each side, and the war news), and
+your plane and ship settings. Change the key with `/map key`, for example `/map key M`.
+
 ## Map of the planet
 
 ![The planet unfolded as a cube cross: six square faces showing the Mediterranean from Gibraltar to Alexandria, with roads, ports, airfields, and depots marked and numbered](../assets/img/map-cube-cross.jpg)

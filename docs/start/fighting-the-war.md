@@ -72,6 +72,23 @@ After that, salvage it or [capture](../combat/capturing.md) it. On foot, expect 
 
 More on the [On the Ground](../encounters/ground.md) page.
 
+## Contracts
+
+Contracts are paid jobs, listed in the Contracts tab of the war map (`=`). Click one, then click Accept. You can also
+type `/contracts` to open the tab, or accept at the Contract block of a site that offers the job. War contracts need a side; Spanish contracts are open to everyone.
+
+| Contract | The job | How it pays | Held at once |
+|---|---|---|---|
+| Cargo | Bring the listed goods to a port, airfield, or depot within 3 hours | Park at the site, then type `/deliver` or finish at its Contract block | 2 |
+| Bounty | Disable the marked enemy | Pays when the target is disabled, if your faction did at least a third of the damage | 1 |
+| Recon | Photograph the marked target from a plane with a Recon Core and Recon Camera: use Take Photo and hold the target in view for 3 seconds | Pays on the photograph | 1 |
+| Spanish | A civilian errand in Spain, without fighting | Hand in at Cartagena's Contract block, or type `/deliver` there | 2 |
+
+## Score
+
+Type `/score` for the Campaign Scoreboard: both sides, the player factions, and the players, with points for combat,
+cargo, and recon.
+
 ## How it fits together
 
 Supply flows from each headquarters to its ports by **ship**, from ports to airfields and depots by **truck**, and

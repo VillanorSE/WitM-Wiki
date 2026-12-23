@@ -13,11 +13,11 @@
 |---|---|---|---|---|---|
 | Fiat 626 | <span class="gray-side">Gray</span> | Utility truck (respawn) | 125,000 | 1 | Gray ports, Valencia, depots |
 | Renault AHN | <span class="green-side">Green</span> | Utility truck (respawn) | 125,000 | 1 | Green ports, Valencia, depots |
-| AB41 | <span class="gray-side">Gray</span> | Armored car | 60,000 | 1 | Gray ports, Valencia, depots, factories |
+| AB41 | <span class="gray-side">Gray</span> | Armored car | 65,000 | 1 | Gray ports, Valencia, depots, factories |
 | Panhard 178 | <span class="green-side">Green</span> | Armored car | 40,000 | 1 | Green ports, Valencia, depots, factories |
 | AB43 | <span class="gray-side">Gray</span> | Armored car | 2,775,000 | 2 | Factories |
 | L6/40 | <span class="gray-side">Gray</span> | Light tank | 1,400,000 | 2 | Depots, factories |
-| Renault R35 | <span class="green-side">Green</span> | Light tank | 2,100,000 | 2 | Green ports, depots, factories |
+| Renault R35 | <span class="green-side">Green</span> | Light tank | 2,100,000 | 2 | Depots, factories |
 | M13/40 | <span class="gray-side">Gray</span> | Medium tank | 5,500,000 | 3 | Depots, factories |
 | Somua S35 | <span class="green-side">Green</span> | Medium tank | 5,525,000 | 3 | Depots, factories |
 | P26/40 | <span class="gray-side">Gray</span> | Heavy tank | 4,225,000 | 4 | Depots, factories |
@@ -54,10 +54,13 @@
 | MS.406 | <span class="green-side">Green</span> | Fighter | 25,000 | 1 | Airfields, factories |
 | D.520 | <span class="green-side">Green</span> | Fighter | 25,000 | 2 | Airfields, factories |
 | Ba.65 | <span class="gray-side">Gray</span> | Attacker | 1,400,000 | 2 | Airfields |
+| Ba.88 | <span class="gray-side">Gray</span> | Attacker | 1,400,000 | 2 | Airfields, factories |
 | FC.20 | <span class="gray-side">Gray</span> | Attacker | 5,475,000 | 3 | Airfields, factories |
+| Breguet 693 | <span class="green-side">Green</span> | Attacker | 1,400,000 | 2 | Airfields, factories |
 | Potez 630 | <span class="green-side">Green</span> | Attacker | 1,400,000 | 3 | Airfields, factories |
-| SM.79 (bomber / torpedo) | <span class="gray-side">Gray</span> | Bomber | 4,100,000 / 4,125,000 | 3 | Airfields, factories |
+| SM.79 (bomber / torpedo) | <span class="gray-side">Gray</span> | Bomber | 4,100,000 / 4,100,000 | 3 | Airfields, factories |
 | V-156-F (bomber / torpedo) | <span class="green-side">Green</span> | Bomber | 4,075,000 | 3 | Airfields, factories |
+| MB.210 | <span class="green-side">Green</span> | Bomber | 4,150,000 | 3 | Airfields, factories |
 | Ju 52 | <span class="gray-side">Gray</span> | Cargo | 700,000 | 1 | Gray ports, hangars, Valencia |
 | F.222 | <span class="green-side">Green</span> | Cargo | 150,000 | 1 | Green ports, hangars, Valencia |
 

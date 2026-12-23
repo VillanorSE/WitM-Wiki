@@ -21,7 +21,9 @@ A cargo ship sunk while unloading still counts as a loss.
 ### Convoy raids
 
 When a player friendly to the convoy's side (standing 500 or more) stays within **1 km** of a cargo ship, the enemy
-starts sending raiders against it, one wave every **18 to 25 minutes**. The raiders scale with the War Level:
+starts sending raiders against it. The first wave comes 15 to 30 minutes after the ship sets out, so even the
+shortest run usually sees one; after that a wave comes every **40 to 55 minutes**. Cargo ships sailing within 5 km of
+each other share one timer, so a group of ships draws one wave, not one each. The raiders scale with the War Level:
 corvettes and destroyers early, cruisers later, with attack planes such as the Ba.65 and FC.20 or D.520 fighters.
 Without an escort there are no raids, so the convoys are a fight you choose.
 

@@ -1,24 +1,59 @@
 # Chat Commands
 
 !!! abstract "Quick facts"
-    - WitM's own commands start with `/`: `/alliance` (pick a side), `/launch` (exchange a vehicle deed), and `/assist`
-      (plane Flight Assist).
+    - WitM's own commands start with `/`. The ones you need first: `/alliance` (pick a side), `/contracts` (paid jobs),
+      and `/launch` (turn a deed into a vehicle).
+    - The `=` key opens the war map, with contracts and settings.
     - Server commands start with `!`: fix a stuck ship, claim your vote reward, list your grids, and more.
 
-## WitM commands
+## The war map key
+
+Press `=` to open the war map. Its tabs are Map, Contracts, War Score, and Settings. On the map, `T` shows or hides
+territories. Change the key with `/map key`.
+
+## Sides
 
 | Command | Who | What it does |
 |---|---|---|
-| `/alliance GRAY` | Faction leader | Ally your faction with Gray; Green becomes your enemy. From the AllianceRepHelper mod. |
-| `/alliance GREEN` | Faction leader | Ally your faction with Green; Gray becomes your enemy. |
-| `/launch` | Anyone carrying a deed | Exchange a vehicle deed for the vehicle, near the vehicle store at one of your side's installations. |
-| `/launch <name>` | Anyone carrying a deed | The same, when you carry several deeds. |
-| `/assist` | Any pilot | Toggle Flight Assist for yourself. |
-| `/assist on` / `/assist off` | Any pilot | Turn Flight Assist on or off for yourself. |
-| `/assist status` | Any pilot | Show whether it is on, with a short pitch report for your current plane. |
-| `/assist log` | Any pilot | Write a flight log (above 100 m/s) to the game log, for reporting problems. |
+| `/alliance GRAY` | Faction founder or leader | Ally your faction with Gray (Italy); Green becomes your enemy. Once per faction. |
+| `/alliance GREEN` | Faction founder or leader | Ally your faction with Green (France); Gray becomes your enemy. |
+| `/alliance status` | Anyone in a faction | Show your faction's and your own reputation with each side. |
+| `/alliance list` | Anyone | Show the factions you can ally with. |
+| `/alliance help` | Anyone | Show the alliance commands. |
 
-`/flightassist` works the same as `/assist`. Flight Assist is explained on [Building](../economy/building.md#flight-assist).
+## Contracts and score
+
+| Command | What it does |
+|---|---|
+| `/contracts` | Open the Contracts tab of the war map. |
+| `/contracts text` | Show the same list as plain text, with a number for each job. |
+| `/contracts take <number>` | Accept the job with that number. `/contracts accept <number>` does the same and reopens the list. |
+| `/deliver` | Hand in a cargo or Spanish contract at its site. |
+| `/score` | Show the Campaign Scoreboard. |
+
+ See [Contracts](fighting-the-war.md#contracts).
+
+## Map
+
+| Command | What it does |
+|---|---|
+| `/map` | Say which key opens the map, and how to change it. |
+| `/map key <name>` | Change the map key, for example `/map key M` or `/map key F10`. |
+| `/map style <1-3>` | Change how territories look on the map. |
+
+## Vehicles, planes, and ships
+
+| Command | What it does |
+|---|---|
+| `/launch` | Carry a vehicle deed to the vehicle store of an installation your side holds, stand within 150 m, and type this. The vehicle appears and the deed is used up. |
+| `/launch <name>` | The same, when you carry several deeds. |
+| `/assist` or `/assist status` | Show whether Flight Assist is on for you, with a short report on your plane. |
+| `/assist on` | Turn Flight Assist on for yourself. To turn it off, use the Settings tab of the war map. |
+| `/assist log` | Write a flight log (above 100 m/s) to the game log, for reporting problems. |
+| `/keel` or `/keel status` | Show the ship handling settings and, at the helm, how your ship's keel is working. |
+
+ `/flightassist` works the same as `/assist`. Flight Assist is
+explained on [Building](../economy/building.md#flight-assist).
 
 ## Server commands
 

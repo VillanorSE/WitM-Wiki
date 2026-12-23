@@ -4,7 +4,7 @@
     - Two warring sides: <span class="gray-side">Gray</span> (Axis, Italian for now) and <span class="green-side">Green</span>
       (Allies, French for now).
     - Two neutral NPC factions: **Traders** (Valencia trade post) and the holder of unclaimed installations.
-    - A faction leader picks a side with `/alliance GRAY` or `/alliance GREEN`.
+    - A faction founder or leader picks a side with `/alliance GRAY` or `/alliance GREEN`, once.
     - Damage costs reputation with the victim and earns half as much with its enemy.
 
 ## The sides
@@ -21,8 +21,9 @@ what that nation actually fielded in the period.
 
 ## Picking a side
 
-New player factions start hostile to both sides. Your faction leader types `/alliance GRAY` or `/alliance GREEN`
-(AllianceRepHelper mod). That sets your faction friendly to the chosen side and hostile to the other.
+New player factions start hostile to both sides. You need a faction to pick one, even if you play alone: press `K`,
+open the Factions tab, and click Create. The founder or a leader then types `/alliance GRAY` or `/alliance GREEN` in
+chat. That sets your faction friendly to the chosen side and hostile to the other. The choice is made only once.
 
 Allied standing lets you:
 

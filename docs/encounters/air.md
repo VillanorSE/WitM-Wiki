@@ -13,9 +13,9 @@
 | Fighter | Re.2000 | MS.406 | WL1 |
 | Fighter | Re.2001 | D.520 | WL2 |
 | Recon | Ro.43 | Loire 130 | WL2 |
-| Attacker | Ba.65 | | WL2 |
+| Attacker | Ba.65, Ba.88 | Breguet 693 | WL2 |
 | Attacker | FC.20 | Potez 630 | WL3 |
-| Bomber / torpedo bomber | SM.79 | V-156-F | WL3 |
+| Bomber / torpedo bomber | SM.79 | V-156-F, MB.210 | WL3 |
 | Cargo | Ju 52 | F.222 | WL1 |
 
 ## Fighter flights

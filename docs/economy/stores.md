@@ -5,6 +5,7 @@
     - A site's supply band moves its prices: Low sells at +30%, Full sells at −15% and buys at −10%.
     - The three special components are **never sold**. You make them from salvage.
     - NPC stores never buy vehicles back.
+    - Stores restock every 2 to 3 hours. When something sells out, it is gone until then.
 
 ## Which store sells what
 

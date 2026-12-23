@@ -28,7 +28,6 @@ eases back to level when you let go. It works above 30 m/s.
 
 | Setting (cockpit Custom Data, section `[Flight Assist]`) | Default |
 |---|---|
-| Enabled | true |
 | Pitch rate at full mouse (deg per s) | 60 |
 | Yaw rate at full mouse (deg per s) | 30 |
 | Roll rate at full roll (deg per s) | 100 |
@@ -36,12 +35,23 @@ eases back to level when you let go. It works above 30 m/s.
 | Return to level (0-1) | 0.3 |
 | Level dead zone (degrees of bank) | 3 |
 | Level fades out by (degrees of bank; 180 always rolls upright) | 150 |
-| Max nose angle from flight path (degrees; 180 off) | 25 |
-| Assist above speed (m/s) | 30 |
+| Max nose angle from flight path (degrees; at most 25) | 25 |
+| Assist above speed (m/s; at most 30) | 30 |
 | Mouse smoothing (seconds) | 0.08 |
 
-Turn it off for yourself with `/assist off`. WitM planes steer by gyro; Draygo's movable control surfaces are
+Turn it off or on for yourself in the Settings tab of the war map (`=`). The `/assist off` command works only for a
+server admin. WitM planes steer by gyro; Draygo's movable control surfaces are
 optional and not used by the scenario's planes.
+
+## Ship handling
+
+!!! note "Next update"
+    Ships on water go where the bow points. A keel stops most sideways drift, and near 15 degrees between the bow and
+    the travel path the ship stops turning further away from it. How fast a ship turns still depends on its rudders,
+    gyros, weight, and length. Only a server admin can turn this off.
+
+    Applies to large grids afloat with water propellers or a naval ship core. Planes and other small grids are not
+    affected.
 
 ## Ship Control
 
@@ -51,6 +61,9 @@ optional and not used by the scenario's planes.
 
     The ship script steers with your gyros and ship rudders and keeps the ship level. At Stop it brakes the ship to a
     halt. To let small tilts be, run it with "deadzone 3" (or "deadzone+" / "deadzone-").
+
+    **A/D** also fire your side thrusters. For docking, run the script with "dock": **A/D** then only strafe, and the
+    ship does not turn. Run "dock" again to steer.
 
     Ship rudders (TT Naval Blocks) will only work where a rudder belongs: in the rear 25% of the hull, in the
     water, with open water behind or below. A rudder that fails switches off and says why in its terminal info.
