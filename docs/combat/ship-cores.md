@@ -46,13 +46,13 @@ ammo, or fuel, so it works as an **armour budget**: you choose between thick pla
 | Recon | 600 | 4,500 | 11.0 t | 135 m/s | 2 / 8 | 1 Military |
 | Attacker | 600 | 4,500 | 12.8 t | 121 m/s | 6 / 20 | 2 Military |
 | Bomber | 800 | 5,500 | 22.0 t | 118 m/s | 4 / 12 | 4 Advanced Military |
-| Naval Utility | 4,000 | 15,000 | 1,000.0 t | 18 m/s | – / – | Basic only |
-| Corvette | 650 | 4,000 | 218.0 t | 22 m/s | 3 / 15 | Basic only |
-| Destroyer | 1,500 | 8,000 | 890.0 t | 45 m/s | 3 / 15 | 40 Military |
-| Cruiser | 4,500 | 21,000 | 1,530.0 t | 44 m/s | 3 / 10 | 20 Advanced Military |
-| Heavy Cruiser | 5,000 | 21,000 | 2,500.0 t | 44 m/s | 2 / 6 | 30 Advanced Military |
-| Battleship | 8,500 | 27,500 | 4,000.0 t | 39 m/s | 2 / 5 | 40 Advanced Military |
-| Carrier | 9,250 | 29,000 | 4,070.0 t | 34 m/s | 1 / 3 | 50 Advanced Military |
+| Naval Utility | 4,600 | 20,000 | 1,000.0 t | 18 m/s | – / – | Basic only |
+| Corvette | 750 | 5,000 | 218.0 t | 22 m/s | 3 / 15 | Basic only |
+| Destroyer | 1,725 | 9,000 | 890.0 t | 45 m/s | 3 / 15 | 40 Military |
+| Cruiser | 5,200 | 23,000 | 1,530.0 t | 44 m/s | 3 / 10 | 20 Advanced Military |
+| Heavy Cruiser | 5,750 | 25,000 | 2,500.0 t | 44 m/s | 2 / 6 | 30 Advanced Military |
+| Battleship | 9,800 | 35,000 | 4,000.0 t | 39 m/s | 2 / 5 | 40 Advanced Military |
+| Carrier | 10,600 | 35,000 | 4,070.0 t | 34 m/s | 1 / 3 | 50 Advanced Military |
 | Base | 6,000 | 20,000 | – | static | – / 2 | Basic only |
 | Outpost | 1,200 | 6,000 | – | static | – / 8 | 4 Industrial |
 | Miner | 100 | 1,500 | – | static | – / 16 | Basic only |
@@ -75,7 +75,7 @@ also counts toward **Weapons**.
 | Capital | 254 mm and up | |
 
 **Basic weapons** are the lightest guns, machine guns and 20 mm guns, and have their own count. **Special** covers
-bomb racks, torpedo racks, and a few other weapon blocks; a 1,000 lb bomb rack or a torpedo rack counts as 2.
+bomb racks, torpedo racks and tubes, and a few other weapon blocks; a 1,000 lb bomb rack or a torpedo rack counts as 2. A ship's torpedo launcher counts 1 for each tube: the quintuple mount 5, the triple mount 3, a single tube 1.
 **Turrets** caps manned plane turrets. The core's terminal lists which blocks fall in each group.
 
 <!-- table:core-weapons -->
@@ -93,7 +93,7 @@ bomb racks, torpedo racks, and a few other weapon blocks; a 1,000 lb bomb rack o
 | Attacker | 8 | 2 | – | – | – | 4 | 2 | 0 |
 | Bomber | 3 | 1 | – | – | – | 4 | 5 | 0 |
 | Naval Utility | 6 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Corvette | 9 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Corvette | 9 | 3 | 0 | 0 | 0 | 3 | 0 | 0 |
 | Destroyer | 16 | 6 | 0 | 0 | 0 | 6 | 0 | 0 |
 | Cruiser | 20 | 12 | 12 | 0 | 0 | 5 | 0 | 0 |
 | Heavy Cruiser | 24 | 20 | 6 | 4 | 0 | 5 | 0 | 0 |
@@ -112,28 +112,28 @@ Breda 20/65 AA mount. 20 mm guns count as basic weapons.
 
 <!-- table:core-other -->
 
-| Core | Propellers | Engines | Wheels | Gyros | Batteries | Seats | Cargo | Safe zones | Siege drives |
-|---|---|---|---|---|---|---|---|---|---|
-| Ground Utility | 0 | 3 | 10 | 2 | 6 | 12 | 18 | 0 | 0 |
-| Armored Car | 0 | 2 | 6 | 1 | 2 | 3 | 5 | 0 | 0 |
-| Light Tank | 0 | 1 | 14 | 1 | 3 | 3 | 5 | 0 | 0 |
-| Medium Tank | 0 | 2 | 20 | 2 | 4 | 4 | 8 | 0 | 0 |
-| Heavy Tank | 0 | 2 | 24 | 2 | 4 | 5 | 8 | 0 | 0 |
-| Plane Utility | 4 | 6 | 0 | 1 | 8 | 10 | 21 | 0 | 0 |
-| Fighter | 2 | 2 | 0 | 1 | 2 | 2 | 6 | 0 | 0 |
-| Recon | 2 | 2 | 0 | 1 | 2 | 4 | 4 | 0 | 0 |
-| Attacker | 3 | 4 | 0 | 1 | 3 | 4 | 8 | 0 | 0 |
-| Bomber | 3 | 4 | 0 | 1 | 4 | 5 | 10 | 0 | 0 |
-| Naval Utility | 7 | 16 | 0 | 3 | 8 | – | 15 | 0 | 0 |
-| Corvette | 5 | 2 | 0 | 2 | 2 | – | 4 | 0 | 0 |
-| Destroyer | 6 | 4 | 0 | 3 | 4 | – | 10 | 0 | 0 |
-| Cruiser | 10 | 24 | 0 | 4 | 7 | – | 36 | 0 | 0 |
-| Heavy Cruiser | 10 | 24 | 0 | 5 | 8 | – | 40 | 0 | 1 |
-| Battleship | 10 | 22 | 0 | 7 | 7 | – | 45 | 0 | 1 |
-| Carrier | 10 | 16 | 0 | 5 | 10 | – | 48 | 0 | 1 |
-| Base | 0 | 3 | 0 | – | 8 | – | 24 | 1 | 0 |
-| Outpost | – | 1 | 0 | – | 2 | – | 8 | 0 | 1 |
-| Miner | 0 | 1 | 0 | 0 | 1 | – | 5 | 0 | 0 |
+| Core | Propellers | Engines | Wheels | Gyros | Batteries | Seats | Cargo | Safe zones | Siege drives | O2/H2 generators |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ground Utility | 0 | 3 | 10 | 2 | 6 | 12 | 18 | 0 | 0 | 3 |
+| Armored Car | 0 | 2 | 6 | 1 | 2 | 3 | 5 | 0 | 0 | 1 |
+| Light Tank | 0 | 1 | 14 | 1 | 3 | 3 | 5 | 0 | 0 | 1 |
+| Medium Tank | 0 | 2 | 20 | 2 | 4 | 4 | 8 | 0 | 0 | 1 |
+| Heavy Tank | 0 | 2 | 24 | 2 | 4 | 5 | 8 | 0 | 0 | 1 |
+| Plane Utility | 4 | 6 | 0 | 1 | 8 | 10 | 21 | 0 | 0 | 3 |
+| Fighter | 2 | 2 | 0 | 1 | 2 | 2 | 6 | 0 | 0 | 1 |
+| Recon | 2 | 2 | 0 | 1 | 2 | 4 | 4 | 0 | 0 | 1 |
+| Attacker | 3 | 4 | 0 | 1 | 3 | 4 | 8 | 0 | 0 | 1 |
+| Bomber | 3 | 4 | 0 | 1 | 4 | 5 | 10 | 0 | 0 | 1 |
+| Naval Utility | 7 | 16 | 0 | 3 | 8 | – | 15 | 0 | 0 | 4 |
+| Corvette | 5 | 2 | 0 | 2 | 2 | – | 4 | 0 | 0 | 2 |
+| Destroyer | 6 | 4 | 0 | 3 | 4 | – | 10 | 0 | 0 | 8 |
+| Cruiser | 10 | 24 | 0 | 4 | 7 | – | 36 | 0 | 0 | 12 |
+| Heavy Cruiser | 10 | 24 | 0 | 5 | 8 | – | 40 | 0 | 1 | 16 |
+| Battleship | 10 | 22 | 0 | 7 | 7 | – | 45 | 0 | 1 | 24 |
+| Carrier | 10 | 16 | 0 | 5 | 10 | – | 48 | 0 | 1 | 16 |
+| Base | 0 | 3 | 0 | – | 8 | – | 24 | 1 | 0 | 8 |
+| Outpost | – | 1 | 0 | – | 2 | – | 8 | 0 | 1 | 4 |
+| Miner | 0 | 1 | 0 | 0 | 1 | – | 5 | 0 | 0 | 0 |
 
 <!-- /table -->
 
