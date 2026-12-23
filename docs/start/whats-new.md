@@ -14,10 +14,6 @@ This is the list for the launch on **26 December**; some of it is not in the pub
 - **New guns:** fixed machine guns, manned turrets, the Breda 37/54, bombs, and torpedoes ([Weapons](../combat/weapons.md)).
 - **Rifles:** Lee-Enfield, Carcano, and Boys anti-tank rifle.
 
-## Leaving at launch
-
-Consty Aircraft Pack - Ordnance, Scope Framework, and SETB Handweapons ([details](../reference/mod-list.md#leaving-at-launch)).
-
 ## Version history
 
 Earlier changes are listed on the Workshop change notes of each mod.

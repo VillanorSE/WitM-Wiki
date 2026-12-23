@@ -3,7 +3,7 @@
 !!! abstract "Quick facts"
     - The server's mods are listed here.
     - You don't need to add anything yourself: Space Engineers downloads the server's mods when you join.
-    - Three mods [leave at launch](#leaving-at-launch). Don't build with them.
+    - Only build with vanilla blocks and blocks from the mods listed here.
 
 ## The scenario
 
@@ -94,38 +94,6 @@ These run the systems above; you never use them directly.
 | GV Inventory Sorter/Assembly Quota | [3082595868](https://steamcommunity.com/sharedfiles/filedetails/?id=3082595868) | Sorts inventories and keeps stock topped up. |
 | Leak Finder | [3170315974](https://steamcommunity.com/sharedfiles/filedetails/?id=3170315974) | Finds air leaks. |
 | Slimmer Characters | [3427773206](https://steamcommunity.com/sharedfiles/filedetails/?id=3427773206) | Slimmer character models. |
-
-## Leaving at launch
-
-!!! danger "Do not build with Consty Aircraft Pack - Ordnance"
-    These three mods are on the server today and leave at launch on **26 December**. Blocks from a removed mod disappear
-    from your grid.
-
-| Mod | Workshop | What goes with it |
-|---|---|---|
-| Consty Aircraft Pack - Ordnance (Weaponcore) - LEAVING | [2881339118](https://steamcommunity.com/sharedfiles/filedetails/?id=2881339118) | Its blocks: listed below. |
-| Scope Framework - LEAVING | [2754014019](https://steamcommunity.com/sharedfiles/filedetails/?id=2754014019) | Weapon scopes. |
-| SETB Handweapons - LEAVING | [3579180401](https://steamcommunity.com/sharedfiles/filedetails/?id=3579180401) | Its hand weapons, including its rifle. WitM Hand Weapons replaces them. |
-
-Consty's **Aircraft Pack** itself stays. Only the **Ordnance** add-on leaves.
-
-### Consty Ordnance blocks not to use
-
-- **Guns and ammo feed:** 20mm Aircraft Autocannon, 20mm Aircraft Autocannon Offset, 40mm Aircraft Cannon, 50 Cal Machinegun, 57mm Aircraft Cannon, 75mm Aircraft Cannon, Ammo Drum (CAP), Ammo Feed Conveyor.
-- **Wing-mounted 20 mm autocannons:** every Wing Embedded, Slim Wing Embedded, and Slim Wing Embedded Rounded 20mm Autocannon, in all left, right, and offset versions.
-- **Bomb, torpedo, and missile mounts:** 1000lb Bomb Mount, 1000lb Bomb Mount (Self Destroying), 250lb Dual Bomb Mount, AGM-114 Hellfire Double Mount, AGM-114 Hellfire Quad Mount, AGM-114 Hellfire Single Mount, Hellfire Single Mount (Component Type), Torpedo Hardpoint, Torpedo Hardpoint (Component Type).
-- **Missile pylons:** Decorative - B-8M1 Rocket Pod (Pylon), Missile Pylon Base, Missile Pylon Hinge Base, Missile Pylon Hinge Base Offset, Missile Pylon Hinge Head, Missile Pylon Tip, Missile Tube Wing.
-- **Gimbal rotors:** Advanced Gimbal Rotor, Advanced Gimbal Rotor Head, Advanced Thin Gimbal Rotor.
-- **Other:** AESA Radar (WC), Decorative - B-8M1 Rocket Pod, Decorative - Gunpod, Decorative - Gunpod Offset, Empty Weapon, Fighter HUD Tracker, JATO Hydrogen Tank, Smoke Launcher (CAP), Smoke Launcher Centered (CAP), Wingtip Contrail Generator, Wingtip Contrail Generator Offset Left, Wingtip Contrail Generator Offset Right, Wingtip Contrail Generator SlimWing, Wingtip Contrail Generator SlimWing Offset Left, Wingtip Contrail Generator SlimWing Offset Right.
-
-Its other blocks, mostly modern missiles, rocket pods, and rotary cannons, are already disabled for players.
-
-## Optional extras
-
-These are in the WitM Steam collection. The server's world does not load them today.
-
-| Mod | Workshop | What it does |
-|---|---|---|
 | Paint Gun | [500818376](https://steamcommunity.com/sharedfiles/filedetails/?id=500818376) | Paint blocks with a spray gun. |
 | Camera Panning | [806331071](https://steamcommunity.com/sharedfiles/filedetails/?id=806331071) | Rotate the camera view. |
 | Suit Toggles (while in a cockpit) | [1866795892](https://steamcommunity.com/sharedfiles/filedetails/?id=1866795892) | Suit controls while seated. |

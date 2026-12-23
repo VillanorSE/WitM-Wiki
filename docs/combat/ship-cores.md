@@ -24,9 +24,6 @@
 
     The Torpedo Rack arrives at launch and is not yet tested in game.
 
-!!! danger "Do not build with Consty Aircraft Pack - Ordnance"
-    That mod leaves the server at launch, and its blocks leave with it. See the [block list](../reference/mod-list.md#leaving-at-launch).
-
 The cores come from the Ship Core Framework mod; War in the Mediterranean supplies its own set. Place the core block
 on your grid and it shows, on its HUD and terminal, how close you are to each limit.
 

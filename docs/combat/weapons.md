@@ -14,9 +14,6 @@
     - Bombs do less damage.
     - There is no Torpedo Rack yet. It arrives at launch and is not yet tested in game.
 
-    Don't use guns or bomb mounts from Consty Aircraft Pack - Ordnance: that mod
-    [leaves at launch](../reference/mod-list.md#leaving-at-launch).
-
 ## Where the guns come from
 
 | Domain | From |

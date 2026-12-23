@@ -6,9 +6,6 @@
     - Every grid needs a [Ship Core](../combat/ship-cores.md) to work.
     - Player planes get **Flight Assist** by default. Large ships can use the **Ship Control** script.
 
-!!! danger "Do not build with Consty Aircraft Pack - Ordnance"
-    That mod leaves the server at launch (26 December). See the [block list](../reference/mod-list.md#leaving-at-launch).
-
 ## The build menu
 
 The G menu is reorganised when the world loads. Tabs, in order:
