@@ -56,7 +56,7 @@ Air reprisals and base strikes:
 - **Base strikes:** bases inside a side's territory belonging to players at war with that side can be bombed.
 - **Reprisals:** attack a factory or ammo depot and a strike comes for you at any War Level.
 
-Both are announced on War News with a countdown GPS, so you get a warning.
+Both are announced on War News as a headline, so you get a warning. There is no GPS marker.
 
 More on the [In the Air](../encounters/air.md) page.
 

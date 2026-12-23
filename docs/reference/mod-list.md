@@ -1,7 +1,7 @@
 # Mod List
 
 !!! abstract "Quick facts"
-    - The server runs 63 mods, all listed here.
+    - The server runs 64 mods, all listed here.
     - You don't need to add anything yourself: Space Engineers downloads the server's mods when you join.
 
 ## The scenario
@@ -54,6 +54,7 @@
 | AllianceRepHelper | [3660799548](https://steamcommunity.com/sharedfiles/filedetails/?id=3660799548) | `/alliance GRAY` or `/alliance GREEN` to pick a side. |
 | Disabled Collision Damage - Vehicles & Players | [3252194102](https://steamcommunity.com/sharedfiles/filedetails/?id=3252194102) | No damage from bumping into vehicles. |
 | Resource Nodes Filters | [3422654770](https://steamcommunity.com/sharedfiles/filedetails/?id=3422654770) | Resource node settings. |
+| Gauge's Grid Garage | [1893742731](https://steamcommunity.com/sharedfiles/filedetails/?id=1893742731) | Stores your ship in a Grid Garage block and brings it back later. |
 
 ## Frameworks
 

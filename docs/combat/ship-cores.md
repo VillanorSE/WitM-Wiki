@@ -25,20 +25,19 @@ ammo, or fuel, so it works as an **armour budget**: you choose between thick pla
 | Heavy Tank | 650 | 4,500 | 80.5 t | 25 m/s | 5 / 10 | 4 Advanced Military |
 | Plane Utility | 3,000 | 12,000 | 100.0 t | 90 m/s | – / – | Basic only |
 | Fighter | 300 | 2,500 | 7.5 t | 147 m/s | 10 / 40 | Basic only |
-| Attacker | 450 | 4,000 | 12.8 t | 121 m/s | 6 / 20 | 2 Military |
-| Bomber | 1,000 | 7,000 | 19.9 t | 118 m/s | 4 / 12 | 4 Advanced Military |
+| Recon | 450 | 3,000 | 9.0 t | 135 m/s | 2 / 8 | 1 Military |
+| Attacker | 600 | 4,000 | 12.8 t | 121 m/s | 6 / 20 | 2 Military |
+| Bomber | 800 | 5,000 | 22.0 t | 118 m/s | 4 / 12 | 4 Advanced Military |
 | Naval Utility | 4,000 | 15,000 | 1,000.0 t | 18 m/s | – / – | Basic only |
 | Corvette | 650 | 4,000 | 218.0 t | 22 m/s | 3 / 15 | Basic only |
 | Destroyer | 1,500 | 8,000 | 890.0 t | 45 m/s | 3 / 15 | 40 Military |
 | Cruiser | 4,500 | 21,000 | 1,530.0 t | 44 m/s | 3 / 10 | 20 Advanced Military |
 | Heavy Cruiser | 5,000 | 21,000 | 2,500.0 t | 44 m/s | 2 / 6 | 30 Advanced Military |
-| Battleship | 8,500 | 27,500 | 4,000.0 t | 39 m/s | 2 / 2 to 5 | 40 Advanced Military |
+| Battleship | 8,500 | 27,500 | 4,000.0 t | 39 m/s | 2 / 5 | 40 Advanced Military |
 | Carrier | 9,250 | 29,000 | 4,070.0 t | 34 m/s | 1 / 3 | 50 Advanced Military |
 | Base | 6,000 | 20,000 | – | static | – / 2 | Basic only |
 | Outpost | 1,200 | 6,000 | – | static | – / 8 | 4 Industrial |
-
-**Battleships** depend on the size of your faction: every faction may have 2, and from 3 members on it may have 1 per
-member, up to 5. You must be in a faction to have one.
+| Miner | 100 | 1,500 | – | static | – / 16 | Basic only |
 
 ## Weapon limits
 
@@ -64,17 +63,19 @@ remaining weapon blocks; the core's terminal lists which blocks fall in each gro
 | Heavy Tank | 5 | 3 | 2 | 1 | – | 1 |
 | Plane Utility | 3 | 0 | – | – | – | 0 |
 | Fighter | 5 | 1 | – | – | – | 0 |
+| Recon | 3 | 0 | – | – | – | 0 |
 | Attacker | 8 | 2 | – | – | – | 4 |
-| Bomber | 6 | 1 | – | – | – | 4 |
+| Bomber | 3 | 1 | – | – | – | 4 |
 | Naval Utility | 6 | 2 | 0 | 0 | 0 | 0 |
 | Corvette | 9 | 3 | 0 | 0 | 0 | 0 |
 | Destroyer | 16 | 6 | 0 | 0 | 0 | 6 |
 | Cruiser | 20 | 12 | 12 | 0 | 0 | 5 |
 | Heavy Cruiser | 24 | 20 | 6 | 4 | 0 | 5 |
-| Battleship | 29 | 23 | 23 | 4 | 4 | 7 |
+| Battleship | 36 | 24 | 12 | 4 | 4 | 8 |
 | Carrier | 44 | 20 | 0 | 0 | 0 | 5 |
 | Base | 24 | 8 | 8 | 2 | 0 | 0 |
 | Outpost | 8 | 4 | 2 | 1 | 0 | 0 |
+| Miner | 0 | 0 | – | – | – | 0 |
 
 ## Propulsion and other blocks
 
@@ -86,18 +87,20 @@ remaining weapon blocks; the core's terminal lists which blocks fall in each gro
 | Medium Tank | – | 2 | 20 | 2 | 4 | 4 | 8 | 0 | 0 |
 | Heavy Tank | – | 2 | 24 | 2 | 4 | 5 | 8 | 0 | 0 |
 | Plane Utility | 4 | 6 | – | 1 | 8 | 10 | 21 | 0 | 0 |
-| Fighter | 2 | 2 | – | 1 | 3 | 2 | 6 | 0 | 0 |
-| Attacker | 3 | 4 | – | 1 | 4 | 4 | 8 | 0 | 0 |
-| Bomber | 4 | 6 | – | 1 | 6 | 5 | 10 | 0 | 0 |
+| Fighter | 2 | 2 | – | 1 | 2 | 2 | 6 | 0 | 0 |
+| Recon | 2 | 2 | – | 1 | 2 | 4 | 4 | 0 | 0 |
+| Attacker | 3 | 4 | – | 1 | 3 | 4 | 8 | 0 | 0 |
+| Bomber | 3 | 4 | – | 1 | 4 | 5 | 10 | 0 | 0 |
 | Naval Utility | 7 | 16 | – | 3 | 8 | – | 15 | 0 | 0 |
 | Corvette | 5 | 2 | – | 2 | 2 | – | 4 | 0 | 0 |
 | Destroyer | 6 | 4 | – | 3 | 4 | – | 10 | 0 | 0 |
 | Cruiser | 10 | 24 | – | 4 | 7 | – | 36 | 0 | 0 |
 | Heavy Cruiser | 10 | 24 | – | 5 | 8 | – | 40 | 0 | 1 |
-| Battleship | 10 | 20 | – | 6 | 7 | – | 45 | 0 | 1 |
+| Battleship | 10 | 22 | – | 7 | 7 | – | 45 | 0 | 1 |
 | Carrier | 10 | 16 | – | 6 | 10 | – | 48 | 0 | 1 |
 | Base | – | 3 | – | – | 8 | – | 24 | 1 | 0 |
 | Outpost | – | 1 | – | – | 2 | – | 8 | 0 | 1 |
+| Miner | – | 1 | – | – | 1 | – | 5 | 0 | 0 |
 
 Naval cores may carry no navigation computers.
 

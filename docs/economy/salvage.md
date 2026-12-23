@@ -38,7 +38,7 @@ Ordnance never appears in the smallest tier.
 | Component | Used for |
 |---|---|
 | Industrial | Speed and yield modules (4 each), Services Terminal (8), water propellers (8 each), air propellers (1 each), the largest wheels (2 each), the Outpost core (4) |
-| Military | Attacker (2), Light Tank (2), Medium Tank (4) and Destroyer (40) cores; stronger basic weapons (20 mm guns, 1 each); lighter guns in the Weapons class |
+| Military | Recon (1), Attacker (2), Light Tank (2), Medium Tank (4) and Destroyer (40) cores; stronger basic weapons (20 mm guns, 1 each); lighter guns in the Weapons class |
 | Advanced Military | Bomber (4), Heavy Tank (4), Cruiser (20), Heavy Cruiser (30), Battleship (40) and Carrier (50) cores; the strongest guns |
 
 In the game's item lists these appear with vanilla's Prototech icons, renamed: Industrial Components are Prototech
