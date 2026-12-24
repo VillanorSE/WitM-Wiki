@@ -7,6 +7,7 @@
       The rest need [special components](../economy/salvage.md).
     - Over the mass cap the grid is slowed and penalised; blocks over a limit don't work.
     - Some cores are capped per player and per faction (a carrier: 1 per player, 3 per faction).
+    - Two [upgrade modules](#upgrade-modules) raise the limits of the Bomber and Recon cores.
 
 The cores come from the Ship Core Framework mod; War in the Mediterranean supplies its own set. Place the core block
 on your grid and it shows, on its HUD and terminal, how close you are to each limit.
@@ -20,31 +21,77 @@ ammo, or fuel, so it works as an **armour budget**: you choose between thick pla
 
 | Core | Max blocks | Max PCU | Max dry mass | Top speed | Per player / faction | Special components to build |
 |---|---|---|---|---|---|---|
-| Ground Utility | 1,500 | 6,000 | 80.0 t | 45 m/s | – / – | Basic only |
-| Armored Car | 400 | 2,500 | 21.0 t | 45 m/s | – / – | Basic only |
-| Light Tank | 400 | 3,000 | 24.5 t | 35 m/s | – / – | 2 Military |
-| Medium Tank | 500 | 3,500 | 45.3 t | 30 m/s | 10 / 20 | 4 Military |
-| Heavy Tank | 650 | 4,500 | 80.5 t | 25 m/s | 5 / 10 | 4 Advanced Military |
+| Ground Utility | 1,600 | 6,000 | 80.0 t | 45 m/s | – / – | Basic only |
+| Armored Car | 600 | 2,500 | 21.0 t | 45 m/s | – / – | Basic only |
+| Light Tank | 600 | 3,000 | 24.5 t | 35 m/s | – / – | 2 Military |
+| Medium Tank | 700 | 3,500 | 45.3 t | 30 m/s | 10 / 20 | 4 Military |
+| Heavy Tank | 800 | 4,500 | 80.5 t | 25 m/s | 5 / 10 | 4 Advanced Military |
 | Plane Utility | 3,000 | 12,000 | 100.0 t | 90 m/s | – / – | Basic only |
-| Fighter | 450 | 3,500 | 8.5 t | 147 m/s | 10 / 40 | Basic only |
-| Recon | 600 | 4,500 | 11.0 t | 135 m/s | 2 / 8 | 1 Military |
-| Attacker | 600 | 4,500 | 12.8 t | 121 m/s | 6 / 20 | 2 Military |
-| Bomber | 800 | 5,500 | 22.0 t | 118 m/s | 4 / 12 | 4 Advanced Military |
+| Fighter | 500 | 3,500 | 8.5 t | 147 m/s | 10 / 40 | Basic only |
+| Recon | 700 | 4,500 | 11.0 t | 135 m/s | 2 / 8 | 1 Military |
+| Attacker | 750 | 4,500 | 12.8 t | 121 m/s | 6 / 20 | 2 Military |
+| Bomber | 950 | 5,500 | 22.0 t | 118 m/s | 4 / 12 | 4 Advanced Military |
 | Naval Utility | 4,600 | 20,000 | 1,000.0 t | 18 m/s | – / – | Basic only |
-| Corvette | 750 | 5,000 | 218.0 t | 22 m/s | 3 / 15 | Basic only |
+| Corvette | 900 | 5,000 | 218.0 t | 22 m/s | 3 / 15 | Basic only |
 | Destroyer | 1,725 | 9,000 | 890.0 t | 45 m/s | 3 / 15 | 40 Military |
 | Cruiser | 5,200 | 23,000 | 1,530.0 t | 44 m/s | 3 / 10 | 20 Advanced Military |
 | Heavy Cruiser | 5,750 | 25,000 | 2,500.0 t | 44 m/s | 2 / 6 | 30 Advanced Military |
 | Battleship | 9,800 | 35,000 | 4,000.0 t | 39 m/s | 2 / 5 | 40 Advanced Military |
 | Carrier | 10,600 | 35,000 | 4,070.0 t | 34 m/s | 1 / 3 | 50 Advanced Military |
-| Base | 6,000 | 20,000 | – | static | – / 2 | Basic only |
-| Outpost | 1,200 | 6,000 | – | static | – / 8 | 4 Industrial |
+| Base | 7,000 | 25,000 | – | static | – / 2 | Basic only |
+| Outpost | 2,000 | 6,000 | – | static | – / 8 | 4 Industrial |
 | Miner | 100 | 1,500 | – | static | – / 16 | Basic only |
 
 <!-- /table -->
 
 **Battleships** depend on the size of your faction: every faction may have 2, and from 3 members on it may have 1 per
 member, up to 5. You must be in a faction to have one.
+
+## Upgrade modules
+
+An upgrade module is a small-grid block that raises the limits of one core. It must touch that core, on any side, and
+you may fit one per plane. It works only while built and switched on; lose it and the plane drops back to the core's
+normal limits.
+
+### Long Range Recon Module
+
+Fits the **Recon** core. Costs 1 Advanced Military Component.
+
+| Limit | Recon | With the module |
+|---|---|---|
+| Max blocks | 700 | 900 |
+| Max dry mass | 11.0 t | 20.0 t |
+| Max PCU | 4,500 | 5,500 |
+| Top speed | 135 m/s | about 122 m/s |
+| Engines | 2 | 4 |
+| Propellers | 2 | 3 |
+| Turrets | 1 | 3 |
+| Bomb racks (250 or 500 lb) | 0 | 1 |
+| Recon cameras | 1 | 2 |
+| Batteries | 2 | 3 |
+| Plane wheels | 3 | 5 |
+| Cargo | 4 | 8 |
+
+Torpedoes and 1,000 lb bombs do not fit.
+
+### Heavy Bomber Module
+
+Fits the **Bomber** core. Costs 2 Advanced Military Components. It is **locked** at the start of Campaign 1: you can't
+build it yet.
+
+| Limit | Bomber | With the module |
+|---|---|---|
+| Max blocks | 950 | 1,650 |
+| Max dry mass | 22.0 t | 34.0 t |
+| Max PCU | 5,500 | 9,500 |
+| Special weapons | 4 | 16 |
+| Turrets | 5 | 8 |
+| Engines | 4 | 6 |
+| Propellers | 3 | 5 |
+| Cargo | 10 | 13 |
+| Basic weapons (fixed guns) | 3 | 2 |
+
+16 special weapons means 16 racks of 250 or 500 lb bombs, or 8 of 1,000 lb bombs or torpedoes.
 
 ## Weapon limits
 

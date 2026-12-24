@@ -20,7 +20,7 @@ to a warship, and the war around you escalates as everyone fights.
 [Mod List](reference/mod-list.md){ .md-button }
 
 !!! info "Which version this wiki describes"
-    The numbers are the ones for the **26 December** launch, checked against the Campaign 1 mod files of **23 December 2026**.
+    The numbers are the ones for the **26 December** launch, checked against the Campaign 1 mod files of **24 December 2026**.
 
 ## Pages
 

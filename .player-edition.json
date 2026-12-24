@@ -2,7 +2,7 @@
  "pages": {
   "combat/capturing.md": "f1a0650339ba23e9432f2e274d7c4fb83d40d81f025fe4097f525802ba569169",
   "combat/rosters.md": "52598098dec86881604d379d22d0a39bc83816888a02173c8c863d2bc92fa721",
-  "combat/ship-cores.md": "8e84047357643d1ffae40006e86d7d98c37858f1e28a8270fa1f013ba77dc916",
+  "combat/ship-cores.md": "def40edf0dbaf502fa32cf9e1b027e4bfe931b0340b12703251e20e1193648c7",
   "combat/weapons.md": "418260fbc3a3c241942134eca486566d760c018e8575178c4c91c8ad4ac5a3b2",
   "economy/building.md": "2830265d16e03650315d7c280b960f7406f7fc90863c0e9e7376024030b117b0",
   "economy/salvage.md": "3c5e9791fdac092a55cefa5c592c493d6c8174cb709a7bb1fceaf9c9351daed0",
@@ -11,7 +11,7 @@
   "encounters/ground.md": "031e4c678b927349e6a40c29e2504ddfa2accf112c40dd7e16b3c15251c66d46",
   "encounters/installations.md": "7262119a9dc053c2c04a78562cadba9f79c64ce3a4600e80a26cb64e11e93e22",
   "encounters/sea.md": "9f4d8ecc218eff85f01f51903b3e75df91b338be96343d4244f0445df997869b",
-  "index.md": "770f9683053295e09646544e00474abc64913b3cc6a3595ac68f3625df09649b",
+  "index.md": "b0bd74a458668b29be9e21445a89e445f554262f12dd3adfbf10ce62b23985da",
   "reference/credits.md": "300ccc4be1478462196b6d2e3968ff4b56efedadade3c0e387253d93cd865a37",
   "reference/glossary.md": "019c1e73204aeac07bd7459609cea18de4cf4c5725b1aee3693b6ccc80bffa20",
   "reference/mod-list.md": "7fac75611d8f01a675693c3b5fadfae494a1287ba18207488e85d6e7741d15d4",
