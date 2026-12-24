@@ -9,20 +9,33 @@
     - Some cores are capped per player and per faction (a carrier: 1 per player, 3 per faction).
 
 !!! warning "These are the launch values (26 December)"
-    Build to the numbers on this page. The mods on the Workshop today still enforce these older ones:
+    Build to the numbers on this page. The mods on the Workshop today still enforce older ones.
 
-    | What | Today | From launch |
+    **Ships: more blocks and PCU** (today → from launch)
+
+    | Core | Max blocks | Max PCU |
     |---|---|---|
-    | Fighter: max blocks | 300 | 450 |
-    | Fighter: max dry mass | 7.5 t | 8.5 t |
-    | Fighter: max PCU | 2,500 | 3,500 |
-    | Recon: max PCU | 4,000 | 4,500 |
-    | Attacker: max PCU | 4,000 | 4,500 |
-    | Bomber: max PCU | 5,000 | 5,500 |
-    | Plane Utility: speed boost | on | off |
-    | Recon: forced broadcast range | 1,500 m | 500 m |
+    | Naval Utility | 4,000 → 4,600 | 15,000 → 20,000 |
+    | Corvette | 650 → 750 | 4,000 → 5,000 |
+    | Destroyer | 1,500 → 1,725 | 8,000 → 9,000 |
+    | Cruiser | 4,500 → 5,200 | 21,000 → 23,000 |
+    | Heavy Cruiser | 5,000 → 5,750 | 21,000 → 25,000 |
+    | Battleship | 8,500 → 9,800 | 27,500 → 35,000 |
+    | Carrier | 9,250 → 10,600 | 29,000 → 35,000 |
 
-    The Torpedo Rack arrives at launch and is not yet tested in game.
+    **Torpedoes:** today a Corvette may carry no Special weapons; from launch it may carry 2. The quintuple launcher
+    rises from 1 Special point to 3. The triple stays at 2 and a single tube at 1. The Torpedo Rack arrives at launch
+    and is not yet tested in game.
+
+    **O2/H2 generators:** today no core limits them. From launch every core does; see
+    [Propulsion and other blocks](#propulsion-and-other-blocks).
+
+    **Planes**
+
+    - Fighter: max blocks 300 → 450, max PCU 2,500 → 3,500, max dry mass 7.5 t → 8.5 t.
+    - Max PCU also rises for the Recon and Attacker (4,000 → 4,500) and the Bomber (5,000 → 5,500).
+    - The Recon's forced broadcast range falls from 1,500 m to 500 m.
+    - The Plane Utility loses its speed boost.
 
 The cores come from the Ship Core Framework mod; War in the Mediterranean supplies its own set. Place the core block
 on your grid and it shows, on its HUD and terminal, how close you are to each limit.
