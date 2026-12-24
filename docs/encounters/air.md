@@ -12,7 +12,7 @@
 |---|---|---|---|
 | Fighter | Re.2000 | MS.406 | WL1 |
 | Fighter | Re.2001 | D.520 | WL2 |
-| Recon | Ro.43 | Loire 130 | WL2 |
+| Recon | Ro.43, Ca.310 | Loire 130 | WL2 |
 | Attacker | Ba.65, Ba.88 | Breguet 693 | WL2 |
 | Attacker | FC.20 | Potez 630 | WL3 |
 | Bomber / torpedo bomber | SM.79 | V-156-F, MB.210 | WL3 |
@@ -26,6 +26,12 @@ At higher war levels, airfields stop sending single fighters and send multiple p
 
 When a plane suffers enough damage or its remote control is knocked out, it crashes. It counts as
 destroyed. Planes are fragile on purpose: their cores allow very little armour.
+
+## Recon patrols
+
+From War Level 2, a Gray Ca.310 now and then flies past near a player, at most one every 20 to 30 minutes. It never
+attacks on its own. If you shoot it, it switches on its tail turret and runs at full speed; it also runs when a hostile
+player comes within 700 m. Green has no recon patrol yet.
 
 ## Cargo planes
 

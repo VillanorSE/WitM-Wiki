@@ -24,6 +24,9 @@ Campaign 1 starts on **26 December 2026**. Everything listed here is in the publ
 - **Radial cowls** for engine nacelles two blocks wide ([Building](../economy/building.md#radial-cowls)).
 - **Name plates** on the air cores ([Ship Cores](../combat/ship-cores.md)).
 - **MnM Projector:** one on cruisers and larger, for repairs ([Ship Cores](../combat/ship-cores.md#mnm-projector)).
+- **Ship throttle and turning** now run in the Framework mod; ships with an older script work as before
+  ([Building](../economy/building.md#ship-control)).
+- **Ca.310:** a Gray recon plane that patrols from War Level 2 ([In the Air](../encounters/air.md#recon-patrols)). It can't be bought.
 
 ## Version history
 

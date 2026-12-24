@@ -98,4 +98,4 @@
 
 <!-- /table -->
 
-Not sold: Spica, Comandante Margottini, Le Triomphant, and Trento sail for the NPCs only.
+Not sold: Spica, Comandante Margottini, Le Triomphant, and Trento sail for the NPCs only. The Gray Ca.310 recon plane is not sold either: capture one from a Gray hangar.

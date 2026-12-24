@@ -63,11 +63,17 @@ Your ship and plane controls are set in the war map (`=`), on the Settings tab.
 ## Ship Control
 
 !!! note "For large ships"
-    A Programmable Block script for large ships: **W/S** step the throttle, **A/D** turn, and the ship holds itself
-    level. The throttle setting shows on your HUD (needs the Text HUD API mod, already pulled in).
+    **W/S** step the throttle, **A/D** turn, and the ship holds itself level. The Framework mod now runs the throttle and
+    the turning. The ship still needs the **Ship Control** script (2.0 or later) on a Programmable Block: it levels the
+    ship and shows the readouts. A ship with an older script keeps
+    working as before.
 
-    The ship script steers with your gyros and ship rudders and keeps the ship level. At Stop it brakes the ship to a
-    halt. To let small tilts be, run it with "deadzone 3" (or "deadzone+" / "deadzone-").
+    The throttle setting shows on your HUD (needs the Text HUD API mod, already pulled in), and the throttle lever clicks
+    and rings on each step. At Stop the ship brakes to a halt. To let small tilts be, run the script with "deadzone 3"
+    (or "deadzone+" / "deadzone-").
+
+    In the Settings tab of the war map you can switch off **W/S** throttle (the keys then give plain thrust) or **A/D**
+    turning (the mouse then turns the ship, and A/D push it sideways; not yet tested by a player).
 
     **A/D** also fire your side thrusters. For docking, run the script with "dock": **A/D** then only strafe, and the
     ship does not turn. Run "dock" again to steer. Docking mode is not yet tested in play.

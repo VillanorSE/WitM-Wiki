@@ -51,7 +51,7 @@ These spawn only inside their own side's territory.
 
 | Installation | Notes |
 |---|---|
-| Hangar | A plane you can steal, lightly guarded by soldiers. |
+| Hangar | A plane you can steal, lightly guarded by soldiers. From War Level 2, a Gray hangar may hold a Ca.310 recon plane. |
 | Garage | One or two ground vehicles you can steal, lightly guarded by soldiers. |
 | Plane factory | Several planes of one type, a store selling that plane, and a supply store. Defended by soldiers and planes. Calls cargo planes, which complete the projected blocks on arrival. |
 | Ground factory | Vehicles of one type, a store selling it, and a supply store. Defended by soldiers and planes. |
