@@ -75,7 +75,7 @@ also counts toward **Weapons**.
 | Capital | 254 mm and up | |
 
 **Basic weapons** are the lightest guns, machine guns and 20 mm guns, and have their own count. **Special** covers
-bomb racks, torpedo racks and tubes, and a few other weapon blocks; a 1,000 lb bomb rack or a torpedo rack counts as 2. A ship's torpedo launcher counts 1 for each tube: the quintuple mount 5, the triple mount 3, a single tube 1.
+bomb racks, torpedo racks and tubes, and a few other weapon blocks; a 1,000 lb bomb rack or a torpedo rack counts as 2. A ship's torpedo launcher counts by size: the quintuple mount 3, the triple mount 2, a single tube 1.
 **Turrets** caps manned plane turrets. The core's terminal lists which blocks fall in each group.
 
 <!-- table:core-weapons -->
@@ -93,7 +93,7 @@ bomb racks, torpedo racks and tubes, and a few other weapon blocks; a 1,000 lb b
 | Attacker | 8 | 2 | – | – | – | 4 | 2 | 0 |
 | Bomber | 3 | 1 | – | – | – | 4 | 5 | 0 |
 | Naval Utility | 6 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Corvette | 9 | 3 | 0 | 0 | 0 | 3 | 0 | 0 |
+| Corvette | 9 | 3 | 0 | 0 | 0 | 2 | 0 | 0 |
 | Destroyer | 16 | 6 | 0 | 0 | 0 | 6 | 0 | 0 |
 | Cruiser | 20 | 12 | 12 | 0 | 0 | 5 | 0 | 0 |
 | Heavy Cruiser | 24 | 20 | 6 | 4 | 0 | 5 | 0 | 0 |
