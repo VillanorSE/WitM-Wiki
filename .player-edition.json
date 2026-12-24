@@ -2,7 +2,7 @@
  "pages": {
   "combat/capturing.md": "f1a0650339ba23e9432f2e274d7c4fb83d40d81f025fe4097f525802ba569169",
   "combat/rosters.md": "52598098dec86881604d379d22d0a39bc83816888a02173c8c863d2bc92fa721",
-  "combat/ship-cores.md": "def40edf0dbaf502fa32cf9e1b027e4bfe931b0340b12703251e20e1193648c7",
+  "combat/ship-cores.md": "670c2f4e7e584b58e8bf09495a1700e4ca23238aff5cc424238ebd6ba53ed18c",
   "combat/weapons.md": "418260fbc3a3c241942134eca486566d760c018e8575178c4c91c8ad4ac5a3b2",
   "economy/building.md": "2830265d16e03650315d7c280b960f7406f7fc90863c0e9e7376024030b117b0",
   "economy/salvage.md": "3c5e9791fdac092a55cefa5c592c493d6c8174cb709a7bb1fceaf9c9351daed0",
@@ -14,7 +14,7 @@
   "index.md": "b0bd74a458668b29be9e21445a89e445f554262f12dd3adfbf10ce62b23985da",
   "reference/credits.md": "300ccc4be1478462196b6d2e3968ff4b56efedadade3c0e387253d93cd865a37",
   "reference/glossary.md": "019c1e73204aeac07bd7459609cea18de4cf4c5725b1aee3693b6ccc80bffa20",
-  "reference/mod-list.md": "7fac75611d8f01a675693c3b5fadfae494a1287ba18207488e85d6e7741d15d4",
+  "reference/mod-list.md": "16adcc10f75b59faf093f3fd1c1d1c39b99d94884d9ae17b91a42b703013aec3",
   "reference/world-settings.md": "365dea410bb6a0f93e83ba5e6cd72b51075c1dea6c5a38a4c9cf15465808568a",
   "start/chat-commands.md": "bd0cfa394e86ea4a07727cee768d768155144202aa962f4f9a3ff788671f5478",
   "start/fighting-the-war.md": "9911a6fcb2aa7761cd1f947dc656d537bd1039f9985e05810730713dffb639e7",

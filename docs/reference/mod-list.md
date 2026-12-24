@@ -59,7 +59,7 @@
 | Gauge's Grid Garage | [1893742731](https://steamcommunity.com/sharedfiles/filedetails/?id=1893742731) | Stores your ship in a Grid Garage block and brings it back later. |
 | GVK11 Siegeable Safe Zones | [3605260551](https://steamcommunity.com/sharedfiles/filedetails/?id=3605260551) | Safe zones that can be besieged. |
 | GVK FSZ - FactionSafeZones | [1502020913](https://steamcommunity.com/sharedfiles/filedetails/?id=1502020913) | Faction safe zones. |
-| GV MnM - super mega experimental | [3038342658](https://steamcommunity.com/sharedfiles/filedetails/?id=3038342658) | Extra automation blocks. |
+| GV MnM - super mega experimental | [3038342658](https://steamcommunity.com/sharedfiles/filedetails/?id=3038342658) | The MnM Projector, for building and repair. See [Ship Cores](../combat/ship-cores.md#mnm-projector). |
 
 ## Frameworks
 

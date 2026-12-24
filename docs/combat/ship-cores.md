@@ -203,6 +203,18 @@ Naval cores may carry no navigation computers.
 
 – means the core sets no limit for that block. 0 means it may carry none.
 
+## MnM Projector
+
+The **MnM Projector** builds and repairs a grid with components from connected cargo.
+
+| Core | MnM Projectors |
+|---|---|
+| Cruiser, Heavy Cruiser, Battleship, Carrier | 1 |
+| Base, Outpost | no limit |
+| Every other core, and grids without a core | 0 |
+
+Only the large-grid MnM Projector is open to players; the small one is off.
+
 ## Siege drives and safe zones
 
 The Heavy Cruiser, Battleship, Carrier, and Outpost cores may carry one **siege drive**. Only the Base core may carry a
