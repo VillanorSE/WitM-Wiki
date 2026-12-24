@@ -12,6 +12,9 @@
 The cores come from the Ship Core Framework mod; War in the Mediterranean supplies its own set. Place the core block
 on your grid and it shows, on its HUD and terminal, how close you are to each limit.
 
+The five plane cores (Fighter, Attacker, Recon, Bomber, and Plane Utility) carry a name plate with an arrow on top.
+Point the arrow toward the front of the plane.
+
 ## Cores at a glance
 
 Top speed is the cap for that class of grid. Max dry mass counts the build components of every block, not cargo,

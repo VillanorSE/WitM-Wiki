@@ -8,7 +8,7 @@
 
 ## The war map key
 
-Press `=` to open the war map. Its tabs are Map, Contracts, War Score, Settings, and Start Here (Start Here arrives at launch on 26 December). On the map, `T` shows or hides
+Press `=` to open the war map. Its tabs are Map, Contracts, War Score, Settings, and Start Here. On the map, `T` shows or hides
 territories. Change the key with `/map key`.
 
 ## Sides

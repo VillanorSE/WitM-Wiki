@@ -6,14 +6,6 @@
     - Some guns cost **Military** or **Advanced Military Components** to build.
     - Out-of-period weapons are hidden from the build menu.
 
-!!! warning "Launch values (26 December)"
-    Until launch the Workshop mods differ:
-
-    - 7.5 to 7.92 mm machine guns, including the Breda 38, fire slower rounds: 550 m/s (730 m/s at launch).
-    - 12.7 mm machine guns: 730 m/s (760 m/s at launch).
-    - Bombs do less damage.
-    - There is no Torpedo Rack yet. It arrives at launch and is not yet tested in game.
-
 ## Where the guns come from
 
 | Domain | From |
@@ -35,12 +27,34 @@
 | Open tail-gun turret, 12.7 mm | 600 rounds/min | 760 m/s | As above; holds 8 L of ammo | 2 Military |
 | Twin Breda 38 | 800 rounds/min | 730 m/s | Twin machine gun in a hull ball mount; fires by itself out to 200 m | – |
 | Breda 20/65 cannon | 240 rounds/min | – | 20 mm fixed gun | 1 Military |
-| Breda 20/65 AA mount | 240 rounds/min | – | Anti-aircraft, out to 1,200 m; only the Armored Car core may carry it | 1 Military |
+| Breda 20/65 AA mount | 240 rounds/min | – | Anti-aircraft, fires by itself out to 1,400 m; only the Armored Car core may carry it | 1 Military |
 | Puteaux SA 18 | 18 rounds/min | – | 37 mm fixed gun; a vehicle version arms the Renault R35 | 1 Military |
 | Breda 37/54 | 120 rounds/min | 800 to 820 m/s | 37 mm fixed gun, high explosive or armor-piercing | 4 Military |
 | 130 mm/45 Mle 1932 quad | 120 rounds/min | – | The Strasbourg's secondary battery | 14 Advanced Military |
 
 Manned turrets have no AI: a player sits in them and aims.
+
+## Machine gun and 20 mm rounds
+
+Every machine gun and heavy machine gun loads a mixed belt that fires tracer, ball, and incendiary rounds in turn:
+
+| Round | What it does |
+|---|---|
+| Tracer | The base damage |
+| Ball | Hits 20% harder than the tracer |
+| Incendiary | Hits like the tracer, plus a small burst of half as much again inside the block it hits |
+
+A second belt, **All-Tracer**, is in the gun's ammo list in the terminal. It is easier to aim with and does less
+damage than the mixed belt. It uses the same magazines.
+
+Machine gun and heavy machine gun rounds fly up to **3 km**, and 20 mm rounds up to **5 km**. Machine gun rounds do full
+damage to 400 m, falling to 80% from 800 m. Heavy machine gun rounds (12.7 mm) do full damage to 800 m, falling to
+70% from about 1,160 m. These are how far a round flies, not how far a gun fires by itself.
+
+## Ship guns
+
+Ship guns scatter two to three times as wide as their packs set them, at every target, so ship duels last longer and
+planes live longer near a fleet. Their range and damage are unchanged.
 
 ## Bombs and torpedoes
 
@@ -49,18 +63,21 @@ Manned turrets have no AI: a player sits in them and aims.
 | 250 lb Dual Bomb Rack | Two 250 lb HE bombs | 1 |
 | 500 lb Bomb Rack | One 500 lb bomb, HE or AP | 1 |
 | 1000 lb Bomb Rack | One 1,000 lb bomb, HE or AP | 2 |
-| Torpedo Rack (at launch, not yet tested) | One torpedo | 2 |
+| Torpedo Rack | One torpedo | 2 |
 
 HE (high explosive) breaks light armor and unarmored targets. AP (armor-piercing) goes through heavy armor. A direct
-hit on a large-grid deck does about this:
+hit on a flat large-grid deck of full armor blocks does about this:
 
-| Bomb | Light armor (wide x deep, blocks) | Heavy armor |
+| Bomb | Light armor | Heavy armor |
 |---|---|---|
-| 250 HE | 3 x 1 | No hole; 7 hits on one spot break a block |
-| 500 HE | 4 x 3, narrowing at the bottom | No hole; 4 hits |
-| 1,000 HE | 4 to 5 x 3 | No hole; 2 hits |
-| 500 AP | 1 x 3 | 1 x 2 |
-| 1,000 AP | 1 x 5, 3 wide at the bottom | 1 x 3 |
+| 250 HE | No block broken; a 3 x 3 patch badly damaged | Little damage |
+| 500 HE | 5 blocks broken in a plus shape; the corners nearly gone | No hole |
+| 1,000 HE | A 3 x 3 patch broken; the layer below and the blocks around badly damaged | No hole |
+| 500 AP | 1 wide, 3 deep | 1 wide, 2 deep |
+| 1,000 AP | 3 layers deep, widest (3 x 3) at the bottom | 1 wide, 3 deep |
+
+Real decks have slopes, half blocks, and thin parts, so bombs break more there, and a second hit in the same hole does
+much more. These figures come from the weapon files and test-rig runs, not from play.
 
 Bombs need about 1.2 m of fall to arm.
 

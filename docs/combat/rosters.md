@@ -51,10 +51,6 @@
 
 ## Air
 
-!!! warning "Launch prices (26 December)"
-    Three prices are lower until launch: both SM.79 bombers sell for 4,100,000 (8,175,000 at launch) and the Breguet 693
-    for 1,400,000 (2,075,000 at launch). Torpedoes arrive at launch and are not yet tested in game.
-
 <!-- table:air -->
 
 | Vehicle | Side | Class | Base price | Sold at |
@@ -92,7 +88,9 @@
 | La Malouine | <span class="green-side">Green</span> | Corvette | 11,025,000 | Ports, Valencia |
 | Francesco Crispi | <span class="gray-side">Gray</span> | Destroyer | 45,650,000 | Ports (War Level 2) |
 | Bougainville | <span class="green-side">Green</span> | Aviso (destroyer class) | 47,075,000 | Ports (War Level 2) |
+| Émile Bertin | <span class="green-side">Green</span> | Light cruiser | 123,175,000 | Ports (War Level 4) |
 | Zara | <span class="gray-side">Gray</span> | Heavy cruiser | 119,125,000 | Ports (War Level 4) |
+| Algérie | <span class="green-side">Green</span> | Heavy cruiser | 164,075,000 | Ports (War Level 4) |
 | Strasbourg | <span class="green-side">Green</span> | Battleship | 198,575,000 | Ports (War Level 5) |
 | Littorio | <span class="gray-side">Gray</span> | Battleship | 335,675,000 | Ports (War Level 5) |
 | Aquila | <span class="gray-side">Gray</span> | Carrier | 106,475,000 | Ports (War Level 5) |
@@ -100,4 +98,4 @@
 
 <!-- /table -->
 
-Not sold: Spica, Comandante Margottini, Le Triomphant, Trento, Émile Bertin, and Algérie sail for the NPCs only.
+Not sold: Spica, Comandante Margottini, Le Triomphant, and Trento sail for the NPCs only.

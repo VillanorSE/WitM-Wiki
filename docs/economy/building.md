@@ -21,6 +21,11 @@ All other categories are hidden.
 Blocks that don't belong in the period are disabled for players by the Block Restrictions mod. NPCs keep them. These
 are **defaults**: a server owner can turn any of them back on in the world's Block Restrictions config.
 
+## Radial cowls
+
+Two engine cowls fit nacelles two blocks wide: **Radial Cowl 2x2x2** and **Radial Cowl 2x2x1.5**. Each takes a single
+block, the back one, and has no collision.
+
 ## Flight Assist
 
 Flight Assist controls your plane's gyros for you. Mouse movement sets a turn rate, the plane rolls into turns, and it

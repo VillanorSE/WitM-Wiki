@@ -46,7 +46,7 @@ paid jobs: click one, then click Accept. See
 
 ### Read it again in game
 
-From launch on 26 December, the **Start Here** tab of the war map shows these same steps. It opens by itself once if you have no side yet. Press `=`
+The **Start Here** tab of the war map shows these same steps. It opens by itself once if you have no side yet. Press `=`
 and click Start Here to read it again.
 
 ### Set up your controls

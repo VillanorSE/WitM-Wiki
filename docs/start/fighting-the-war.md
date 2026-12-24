@@ -74,8 +74,8 @@ More on the [On the Ground](../encounters/ground.md) page.
 
 ## Contracts
 
-!!! warning "Coming at launch (26 December)"
-    Contracts are not yet tested in game from start to finish. Spanish contracts are not in the published mods yet.
+!!! warning "Not yet fully tested"
+    Contracts are not yet tested in game from start to finish.
 
 Contracts are paid jobs, listed in the Contracts tab of the war map (`=`). Click one, then click Accept. You can also
 type `/contracts` to open the tab, or accept at the Contract block of a site that offers the job. War contracts need a side; Spanish contracts are open to everyone.
