@@ -41,7 +41,7 @@
 | (IAP) Inconvenient Additions Pack | [2883075089](https://steamcommunity.com/sharedfiles/filedetails/?id=2883075089) | Blocks used by several vehicles. |
 | Yakobe's Machinations | [3431829641](https://steamcommunity.com/sharedfiles/filedetails/?id=3431829641) | Blocks used by several vehicles. |
 | VAP - Vehicles Addon Pack | [3409154935](https://steamcommunity.com/sharedfiles/filedetails/?id=3409154935) | Vehicle blocks. |
-| Pipelines | [2499720849](https://steamcommunity.com/sharedfiles/filedetails/?id=2499720849) | Pipeline blocks. |
+| GVK Pipelines NoPhysics | [2840967825](https://steamcommunity.com/sharedfiles/filedetails/?id=2840967825) | Pipeline blocks. The pipes have no collision. |
 | Modified Modular Airfield Runway | [2686769006](https://steamcommunity.com/sharedfiles/filedetails/?id=2686769006) | Runway blocks. |
 
 ## World rules
@@ -57,7 +57,7 @@
 | AllianceRepHelper | [3660799548](https://steamcommunity.com/sharedfiles/filedetails/?id=3660799548) | `/alliance GRAY` or `/alliance GREEN` to pick a side. |
 | Faction Buddy Up | [3135330553](https://steamcommunity.com/sharedfiles/filedetails/?id=3135330553) | Lets allied player factions work together. |
 | Disabled Collision Damage - Vehicles & Players | [3252194102](https://steamcommunity.com/sharedfiles/filedetails/?id=3252194102) | No damage from bumping into vehicles. |
-| Resource Nodes Filters | [3422654770](https://steamcommunity.com/sharedfiles/filedetails/?id=3422654770) | Resource node settings. |
+| GVK Resource Nodes | [2657571762](https://steamcommunity.com/sharedfiles/filedetails/?id=2657571762) | Static drills that mine the ore below them. |
 | Gauge's Grid Garage | [1893742731](https://steamcommunity.com/sharedfiles/filedetails/?id=1893742731) | Stores your ship in a Grid Garage block and brings it back later. |
 | GVK11 Siegeable Safe Zones | [3605260551](https://steamcommunity.com/sharedfiles/filedetails/?id=3605260551) | Safe zones that can be besieged. |
 | GVK FSZ - FactionSafeZones | [1502020913](https://steamcommunity.com/sharedfiles/filedetails/?id=1502020913) | Faction safe zones. |
