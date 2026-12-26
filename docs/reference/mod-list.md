@@ -22,6 +22,7 @@
 |---|---|---|
 | Fletcher Armaments [Weaponcore Edition] | [2844434226](https://steamcommunity.com/sharedfiles/filedetails/?id=2844434226) | Naval guns on the warships. |
 | Terran Titans - Naval Blocks | [2899106264](https://steamcommunity.com/sharedfiles/filedetails/?id=2899106264) | Ship blocks. |
+| Terran Titans - Naval Advanced Systems | [3706927250](https://steamcommunity.com/sharedfiles/filedetails/?id=3706927250) | Ship systems. |
 | Terran Titans - WW2 Weapons Pack | [3043566172](https://steamcommunity.com/sharedfiles/filedetails/?id=3043566172) | WW2 guns. |
 | Boat Parts | [2685161727](https://steamcommunity.com/sharedfiles/filedetails/?id=2685161727) | Hulls and boat parts. |
 | Carrier Landing - Arrestor Cable and Tailhook | [2219683817](https://steamcommunity.com/sharedfiles/filedetails/?id=2219683817) | Landing planes on carriers. |
