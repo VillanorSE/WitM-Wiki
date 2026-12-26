@@ -5,7 +5,7 @@
       destroyed.
     - **Temporary:** factories, garages, hangars, the Manufactory, and ammo depots spawn inside their side's territory
       and eventually despawn.
-    - Most installations are crewed by armed bots and call in defenders when a hostile player gets close.
+    - Most installations are crewed by armed soldiers and call in defenders when a hostile player gets close.
     - Attacking a factory or ammo depot brings a reprisal raid. Garages and hangars don't.
 
 ## Permanent installations
@@ -51,8 +51,8 @@ These spawn only inside their own side's territory.
 
 | Installation | Notes |
 |---|---|
-| Hangar | A plane you can steal, lightly guarded by soldiers. From War Level 2, a Gray hangar may hold a Ca.310 recon plane. |
-| Garage | One or two ground vehicles you can steal, lightly guarded by soldiers. |
+| Hangar | A plane you can steal, lightly guarded by soldiers. From War Level 2, it may hold a recon plane: a Ca.310 (Gray) or a Potez 63.11 (Green). |
+| Garage | One or two ground vehicles you can steal, lightly guarded by soldiers. Some hold an anti-air truck: a Fiat 626 (Gray) or a Renault AHN (Green). |
 | Plane factory | Several planes of one type, a store selling that plane, and a supply store. Defended by soldiers and planes. Calls cargo planes, which complete the projected blocks on arrival. |
 | Ground factory | Vehicles of one type, a store selling it, and a supply store. Defended by soldiers and planes. |
 | Manufactory | Component loot in its cargo boxes; production blocks you can grind for components; and a component store. Defended by soldiers. |

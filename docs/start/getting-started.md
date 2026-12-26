@@ -47,7 +47,7 @@ paid jobs: click one, then click Accept. See
 ### Read it again in game
 
 The **Start Here** tab of the war map shows these same steps. It opens by itself once if you have no side yet. Press `=`
-and click Start Here to read it again.
+and click Start Here to read it again. The tab also lists optional plugins for your own PC.
 
 ### Set up your controls
 

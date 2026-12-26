@@ -20,7 +20,7 @@ to a warship, and the war around you escalates as everyone fights.
 [Mod List](reference/mod-list.md){ .md-button }
 
 !!! info "Which version this wiki describes"
-    Campaign 1 starts on **26 December 2026**. The numbers are those of the published mods, checked against their files of **24 December 2026**.
+    Campaign 1 starts on **26 December 2026**. The numbers are those of the published mods, checked against their files of **26 December 2026**.
 
 ## Pages
 

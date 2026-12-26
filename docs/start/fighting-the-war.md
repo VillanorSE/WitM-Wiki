@@ -10,7 +10,7 @@
 | Installations | Ports, airfields, depots, factories, garages, hangars, wrecks | [Installations](../encounters/installations.md) |
 | Sea | Cargo ships, convoy raiders, warships | [At Sea](../encounters/sea.md) |
 | Air | Fighters, attackers, bombers, cargo planes, strikes | [In the Air](../encounters/air.md) |
-| Ground | Depot patrols, defenders, truck convoys, bots | [On the Ground](../encounters/ground.md) |
+| Ground | Depot patrols, defenders, truck convoys, soldiers | [On the Ground](../encounters/ground.md) |
 
 ## Installations
 
@@ -21,7 +21,7 @@ Manufactory, and ammo depots.
 
 Some installations start unowned by either faction. These become claimed when a faction's territory expands to cover it. They change hands as territories grow and shrink.
 
-Most installations have armed bot crews and call in defenders when a hostile player gets close. Pick your targets
+Most installations have armed soldiers and call in defenders when a hostile player gets close. Pick your targets
 with that in mind:
 
 - **Garages and hangars** hold one or two vehicles behind a light guard, and attacking them never brings a reprisal.
@@ -68,7 +68,7 @@ Ground fighting centers on the **vehicle depots**. Each depot owned by a faction
 the Supply Runs LCD with a GPS on the lead truck, so you can escort them. Disable a truck in an enemy column may stop the convoy.
 
 A crippled NPC vehicle stops for good, but its turrets keep firing, so knock out the guns before you walk up.
-After that, salvage it or [capture](../combat/capturing.md) it. On foot, expect armed bots guarding most installations.
+After that, salvage it or [capture](../combat/capturing.md) it. On foot, expect armed soldiers guarding most installations.
 
 More on the [On the Ground](../encounters/ground.md) page.
 

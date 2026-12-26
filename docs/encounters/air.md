@@ -12,7 +12,7 @@
 |---|---|---|---|
 | Fighter | Re.2000 | MS.406 | WL1 |
 | Fighter | Re.2001 | D.520 | WL2 |
-| Recon | Ro.43, Ca.310 | Loire 130 | WL2 |
+| Recon | Ro.43, Ca.310 | Loire 130, Potez 63.11 | WL2 |
 | Attacker | Ba.65, Ba.88 | Breguet 693 | WL2 |
 | Attacker | FC.20 | Potez 630 | WL3 |
 | Bomber / torpedo bomber | SM.79 | V-156-F, MB.210 | WL3 |
@@ -29,9 +29,10 @@ destroyed. Planes are fragile on purpose: their cores allow very little armour.
 
 ## Recon patrols
 
-From War Level 2, a Gray Ca.310 now and then flies past near a player, at most one every 20 to 30 minutes. It never
+From War Level 2, a recon plane now and then flies past near a player inside its side's territory: the Ca.310 for Gray,
+the Potez 63.11 for Green. Each side sends at most one every 20 to 30 minutes. It never
 attacks on its own. If you shoot it, it switches on its tail turret and runs at full speed; it also runs when a hostile
-player comes within 700 m. Green has no recon patrol yet.
+player comes within 700 m.
 
 ## Cargo planes
 

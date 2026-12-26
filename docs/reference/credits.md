@@ -10,7 +10,7 @@ War in the Mediterranean is made by **VillanorSE**.
 ## Built on
 
 The scenario would not exist without the authors of the mods it runs on: Modular Encounters Systems, WeaponCore,
-Ship Core Framework, Water Mod, AiEnabled, Hostile Takeover, Block Restrictions, Relative Top Speed,
+Ship Core Framework, Water Mod, Hostile Takeover, Block Restrictions, Relative Top Speed,
 AllianceRepHelper, ModAdjusterV2, Text HUD API, and every weapon and part pack on the [Mod List](mod-list.md). Each
 is credited on its own Workshop page.
 

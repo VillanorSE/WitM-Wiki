@@ -4,7 +4,7 @@
     - Ground NPCs live around the **vehicle depots**: patrols drive the roads, defenders come out to meet you.
     - **Truck convoys** carry supply from ports to airfields and depots along the roads.
     - A disabled NPC vehicle stops for good but its turrets keep shooting.
-    - Bots (AiEnabled) guard most installations on foot.
+    - Soldiers guard most installations on foot.
 
 ## Depot patrols and defenders
 
@@ -34,6 +34,7 @@ It stays where it is with its turrets still firing, so finish the guns before yo
 once no player is within 1 km. Disabled vehicles are a good source of salvage, or you can
 [capture](../combat/capturing.md) them.
 
-## Bots
+## Soldiers
 
-Installations carry crews of AiEnabled bots. The Manufactory, battleship, and carriers carry the biggest crews (10).
+French and Italian soldiers in uniform crew the installations. Once you clear a crew, it returns only after players
+leave the area. The Manufactory, battleship, and carriers carry the biggest crews (10).

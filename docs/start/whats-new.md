@@ -14,6 +14,21 @@ Campaign 1 starts on **26 December 2026**. Everything listed here is in the publ
 - **New guns:** fixed machine guns, manned turrets, the Breda 37/54, bombs, and torpedoes ([Weapons](../combat/weapons.md)).
 - **Rifles:** Lee-Enfield, Carcano, and Boys anti-tank rifle.
 
+## Added on 25 and 26 December
+
+- **Submachine guns and PIAT:** the MAB 38A, the MAS-38, and a British anti-tank launcher
+  ([Weapons](../combat/weapons.md#hand-weapons)).
+- **Ship torpedoes:** the launchers fire our own torpedo, and you aim the deck tubes by hand
+  ([Weapons](../combat/weapons.md#bombs-and-torpedoes)).
+- **Twin plane turrets**, and naval shells that arc over the horizon.
+- **New core limits** per player and per faction, and new garage and connector limits
+  ([Ship Cores](../combat/ship-cores.md#cores-at-a-glance)).
+- **War Levels** take three times as many points
+  ([Territory and War Level](../world/territory-war-level.md#war-level)).
+- **Potez 63.11:** a recon plane for Green, in hangars and on patrol from War Level 2.
+- **Anti-air trucks** for both sides, in garages.
+- **Heavy Turret Mounts:** armored bases for large turrets.
+
 ## Added on 24 December
 
 - **Machine gun belts:** tracer, ball, and incendiary, or an all-tracer belt

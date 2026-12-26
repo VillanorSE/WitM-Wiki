@@ -22,7 +22,6 @@
 |---|---|---|
 | Fletcher Armaments [Weaponcore Edition] | [2844434226](https://steamcommunity.com/sharedfiles/filedetails/?id=2844434226) | Naval guns on the warships. |
 | Terran Titans - Naval Blocks | [2899106264](https://steamcommunity.com/sharedfiles/filedetails/?id=2899106264) | Ship blocks. |
-| Terran Titans - Naval Advanced Systems | [3706927250](https://steamcommunity.com/sharedfiles/filedetails/?id=3706927250) | Ship systems. |
 | Terran Titans - WW2 Weapons Pack | [3043566172](https://steamcommunity.com/sharedfiles/filedetails/?id=3043566172) | WW2 guns. |
 | Boat Parts | [2685161727](https://steamcommunity.com/sharedfiles/filedetails/?id=2685161727) | Hulls and boat parts. |
 | Carrier Landing - Arrestor Cable and Tailhook | [2219683817](https://steamcommunity.com/sharedfiles/filedetails/?id=2219683817) | Landing planes on carriers. |
@@ -36,6 +35,7 @@
 | Tank Track Pack: Morue | [3225398014](https://steamcommunity.com/sharedfiles/filedetails/?id=3225398014) | Tank tracks. |
 | Tank Tracks Builder | [3209005014](https://steamcommunity.com/sharedfiles/filedetails/?id=3209005014) | Building tracked vehicles. |
 | AQD - Armor Expansion | [1939935505](https://steamcommunity.com/sharedfiles/filedetails/?id=1939935505) | Extra armor shapes. |
+| Heavy Turret Mounts | [3863387352](https://steamcommunity.com/sharedfiles/filedetails/?id=3863387352) | Armored turret bases, 3x3 and 5x5, that feed ammo through the middle. |
 | ArmourEssentials | [3660034986](https://steamcommunity.com/sharedfiles/filedetails/?id=3660034986) | Armor blocks. |
 | (IAP) Inconvenient Additions Pack | [2883075089](https://steamcommunity.com/sharedfiles/filedetails/?id=2883075089) | Blocks used by several vehicles. |
 | Yakobe's Machinations | [3431829641](https://steamcommunity.com/sharedfiles/filedetails/?id=3431829641) | Blocks used by several vehicles. |
@@ -54,6 +54,7 @@
 | Block Restrictions | [2053202808](https://steamcommunity.com/sharedfiles/filedetails/?id=2053202808) | Keeps out-of-period blocks out of the G menu. |
 | Relative Top Speed | [1359618037](https://steamcommunity.com/sharedfiles/filedetails/?id=1359618037) | Raises the speed cap to 150 m/s. See [World Settings](world-settings.md). |
 | AllianceRepHelper | [3660799548](https://steamcommunity.com/sharedfiles/filedetails/?id=3660799548) | `/alliance GRAY` or `/alliance GREEN` to pick a side. |
+| Faction Buddy Up | [3135330553](https://steamcommunity.com/sharedfiles/filedetails/?id=3135330553) | Lets allied player factions work together. |
 | Disabled Collision Damage - Vehicles & Players | [3252194102](https://steamcommunity.com/sharedfiles/filedetails/?id=3252194102) | No damage from bumping into vehicles. |
 | Resource Nodes Filters | [3422654770](https://steamcommunity.com/sharedfiles/filedetails/?id=3422654770) | Resource node settings. |
 | Gauge's Grid Garage | [1893742731](https://steamcommunity.com/sharedfiles/filedetails/?id=1893742731) | Stores your ship in a Grid Garage block and brings it back later. |
@@ -71,8 +72,6 @@ These run the systems above; you never use them directly.
 | WeaponCore - 3.0 | [3154371364](https://steamcommunity.com/sharedfiles/filedetails/?id=3154371364) | Runs the modded weapons. |
 | Ship Core Framework | [3552595651](https://steamcommunity.com/sharedfiles/filedetails/?id=3552595651) | Ship Cores and block limits. See [Ship Cores](../combat/ship-cores.md). |
 | Water Mod | [2200451495](https://steamcommunity.com/sharedfiles/filedetails/?id=2200451495) | The sea. |
-| AiEnabled | [2596208372](https://steamcommunity.com/sharedfiles/filedetails/?id=2596208372) | Bot crews. |
-| Bot_spawner | [2336089504](https://steamcommunity.com/sharedfiles/filedetails/?id=2336089504) | Bot models for AiEnabled. |
 | ModAdjusterV2 | [3017795356](https://steamcommunity.com/sharedfiles/filedetails/?id=3017795356) | Applies the Framework's tech costs. |
 | Tank Tracks Framework & API | [3208995513](https://steamcommunity.com/sharedfiles/filedetails/?id=3208995513) | Runs tank tracks. |
 | Definition Extension API | [2756894170](https://steamcommunity.com/sharedfiles/filedetails/?id=2756894170) | Support library for other mods. |
@@ -89,6 +88,7 @@ These run the systems above; you never use them directly.
 | HUD Compass | [1469072169](https://steamcommunity.com/sharedfiles/filedetails/?id=1469072169) | Compass on the HUD. |
 | Colorful Icons | [801185519](https://steamcommunity.com/sharedfiles/filedetails/?id=801185519) | Coloured item icons. |
 | Edge Be Gone! (No armor edges) | [2042716312](https://steamcommunity.com/sharedfiles/filedetails/?id=2042716312) | Hides armor edges. |
+| GVK No Tree Physics | [3807055816](https://steamcommunity.com/sharedfiles/filedetails/?id=3807055816) | Turns off tree physics on your PC. |
 | Screen Gunk Be Gone! | [1289657379](https://steamcommunity.com/sharedfiles/filedetails/?id=1289657379) | Cleaner screen effects. |
 | AutoCloseDoors | [1843256487](https://steamcommunity.com/sharedfiles/filedetails/?id=1843256487) | Doors close on their own. |
 | GV Inventory Sorter/Assembly Quota | [3082595868](https://steamcommunity.com/sharedfiles/filedetails/?id=3082595868) | Sorts inventories and keeps stock topped up. |
