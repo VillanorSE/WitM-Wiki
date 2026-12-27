@@ -42,6 +42,7 @@
 | Yakobe's Machinations | [3431829641](https://steamcommunity.com/sharedfiles/filedetails/?id=3431829641) | Blocks used by several vehicles. |
 | VAP - Vehicles Addon Pack | [3409154935](https://steamcommunity.com/sharedfiles/filedetails/?id=3409154935) | Vehicle blocks. |
 | GVK Pipelines NoPhysics | [2840967825](https://steamcommunity.com/sharedfiles/filedetails/?id=2840967825) | Pipeline blocks. The pipes have no collision. |
+| Attachments - large to small grid without limits! | [516770964](https://steamcommunity.com/sharedfiles/filedetails/?id=516770964) | Attaches small grids to large grids and the other way round. |
 | Modified Modular Airfield Runway | [2686769006](https://steamcommunity.com/sharedfiles/filedetails/?id=2686769006) | Runway blocks. |
 
 ## World rules
