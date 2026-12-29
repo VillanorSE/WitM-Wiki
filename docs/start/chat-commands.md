@@ -68,7 +68,7 @@ docked by a connector don't. `/claim` is refused if any block belongs to someone
 
 ## Server commands
 
-The server runs three plugins with commands for players. Type them in chat.
+The server runs plugins with commands for players. Type them in chat.
 
 | Command | What it does |
 |---|---|
@@ -83,5 +83,32 @@ The server runs three plugins with commands for players. Type them in chat.
 
 `!fixship` fails while a connector or landing gear is locked, or while anyone is sitting in a seat or cryo pod on the
 ship. Unlock and get everyone out first. It has a cooldown between uses.
+
+### Stuck vehicles
+
+| Command | What it does |
+|---|---|
+| `!unstuck`, `!unstuckit`, or `!rescue` | Free your stuck vehicle: after a short countdown, the server pushes it clear and stops its motion. Sit in it, or look at it on foot. |
+
+`!phys rescue` and `!phys unstuckit` do the same. The vehicle must belong to you or your faction.
+
+The numbers below are the plugin's defaults; the server may use others.
+
+- On foot, look at the vehicle from within 50 m.
+- The countdown is 5 seconds.
+- You then wait 5 minutes before the next rescue, and so does that vehicle.
+
+The command is refused when:
+
+- the vehicle is moving faster than 2 m/s (a vehicle that is shaking violently is excepted);
+- it took damage in the last 30 seconds;
+- an enemy player or grid is within 1,000 m;
+- it is neither near the ground nor touching something;
+- its center is below the ground;
+- it is a station without wheels, landing gear, or thrusters, or one buried more than 4 m deep. A station that can be
+  rescued becomes a ship.
+
+The countdown stops if the vehicle takes damage or an enemy comes near. It also stops if you move more than 4 m on foot,
+or, when you are seated, if the vehicle starts moving.
 
 The mods underneath (MES, Ship Core, WeaponCore, Water Mod) have their own commands; see their Workshop pages.
