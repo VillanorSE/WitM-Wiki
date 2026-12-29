@@ -57,6 +57,15 @@ Contracts are not yet tested in game from start to finish.
  `/flightassist` works the same as `/assist`. Flight Assist is
 explained on [Building](../economy/building.md#flight-assist).
 
+## Faction grids
+
+| Command | Who | What it does |
+|---|---|---|
+| `/claim` | Faction founder or leader | Take over the grid of another member of your faction, even while they are offline. Sit in it, or look at it from within 100 m, type `/claim`, and type it again within 30 seconds to confirm. |
+
+The grid becomes yours and is shared with your faction. Parts on its rotors, pistons, and hinges come with it; grids
+docked by a connector don't. `/claim` is refused if any block belongs to someone outside your faction, NPCs included.
+
 ## Server commands
 
 The server runs three plugins with commands for players. Type them in chat.
