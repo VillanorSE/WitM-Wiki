@@ -92,8 +92,6 @@ ship. Unlock and get everyone out first. It has a cooldown between uses.
 
 `!phys rescue` and `!phys unstuckit` do the same. The vehicle must belong to you or your faction.
 
-The numbers below are the plugin's defaults; the server may use others.
-
 - On foot, look at the vehicle from within 50 m.
 - The countdown is 5 seconds.
 - You then wait 5 minutes before the next rescue, and so does that vehicle.
